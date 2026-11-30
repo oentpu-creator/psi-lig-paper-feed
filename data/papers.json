@@ -16288,5 +16288,118 @@
     "url": "http://arxiv.org/abs/2611.34116v1",
     "fetched_at": "2026-11-26T06:27:45.858580+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.36922v1",
+    "source": "arxiv",
+    "title": "Analysis of the Origin of the Peak Shift under Back-side Illumination in the SOI Pixel Detector XRPIX",
+    "authors": [
+      "Fumiya Shiga",
+      "Takayoshi Kohmura",
+      "Yuusuke Uchida",
+      "Ikuo Kurachi",
+      "Kouichi Hagino"
+    ],
+    "year": 2026,
+    "abstract": "X-ray spectra obtained by Front Illumination (FI) or Back Illumination (BI) configurations have been deeply studied by using full depletion of around $300~\\mathrm{μm}$ silicon-on-insulator (SOI) pixel sensor called as XRPIX8 which has high detection efficiency over a wide energy range from soft to hard X-rays. The results show that the X-ray peak positions in the BI configuration shift toward lower energies, with a larger shift for lower energy X-rays. To investigate the origin of this peak shift, we evaluated the charge collection efficiency based on the trap density distribution obtained from reverse-bias I-V measurements and considered the effect of charge cloud spreading based on the electric field distribution. The results indicate that the contribution of charge loss due to back-side",
+    "doi": "10.1016/j.nima.2026.172245",
+    "pdf_url": "https://arxiv.org/pdf/2611.36922v1",
+    "journal": "Nuclear Instruments and Methods in Physics Research Section A, 1095, 172245, (2026)",
+    "url": "http://arxiv.org/abs/2611.36922v1",
+    "fetched_at": "2026-11-30T05:44:23.099075+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.35183v1",
+    "source": "arxiv",
+    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+    "authors": [
+      "Eric A. Posner",
+      "Shivam Saran"
+    ],
+    "year": 2026,
+    "abstract": "This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+    "doi": "10.1111/jels.70046",
+    "pdf_url": "https://arxiv.org/pdf/2611.35183v1",
+    "journal": "Journal of Empirical Legal Studies, 2026; 0:1-20",
+    "url": "http://arxiv.org/abs/2611.35183v1",
+    "fetched_at": "2026-11-30T05:44:23.099540+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.36853v1",
+    "source": "arxiv",
+    "title": "Learning Video Exposure Correction:Large-Scale Real-World Dataset and Method",
+    "authors": [
+      "Siru Zhang",
+      "Huiyuan Fu",
+      "Jin Liu",
+      "Bo Wang",
+      "Chuanming Wang",
+      "Chongqi Sun"
+    ],
+    "year": 2026,
+    "abstract": "Exposure correction aims to enhance visual data degraded by improper exposures, thereby improving perceptual quality. While substantial progress has been achieved in single-image exposure correction, its extension to videos remains largely underexplored. Applying frame-wise correction methods to videos often results in flickering artifacts and degraded visual coherence. Progress in video exposure correction has also been hindered by the lack of a large-scale paired benchmark. To address this limitation, we introduce a real-world paired video exposure correction dataset that covers both underexposed and overexposed dynamic scenes. The dataset comprises 36K spatially aligned frame pairs acquired using a dual-camera acquisition system equipped with a beam splitter, which enables synchronized ",
+    "doi": "10.1109/TPAMI.2026.3739518",
+    "pdf_url": "https://arxiv.org/pdf/2611.36853v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2611.36853v1",
+    "fetched_at": "2026-11-30T05:44:57.411258+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.37038v1",
+    "source": "arxiv",
+    "title": "Environmental Effect Compensation in SHM through Conditional Covariances: Application to the Icebreaker \"Polarstern\"",
+    "authors": [
+      "Simon Schlumbohm",
+      "Lizzie Neumann",
+      "Philipp Wittenberg",
+      "Jan Gertheiss"
+    ],
+    "year": 2026,
+    "abstract": "In structural health monitoring (SHM) systems, data is collected from a multitude of sensors measuring, for example, vibration, the strain on the structure, and potentially multiple different, additional features holding environmental or operational information. Notably, changes in the measured output do not necessarily originate from structural damage but are often induced by environmental changes. Accurately determining these confounding factors -- and subsequently removing their influence -- is therefore of high importance for reliable diagnostics. Many current methods for compensating environmental or operational effects rely on various forms of so-called response surface modeling, which, however, overlook possible variations in higher-order statistical moments. To address this issue, ",
+    "doi": "10.47964/1326.10750.061",
+    "pdf_url": "https://arxiv.org/pdf/2611.37038v1",
+    "journal": "Proceedings of the XIII International Conference on Structural Dynamics (EURODYN 2026), pp. 1389-1400 (2026)",
+    "url": "http://arxiv.org/abs/2611.37038v1",
+    "fetched_at": "2026-11-30T05:45:38.637585+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.37193v1",
+    "source": "arxiv",
+    "title": "Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization",
+    "authors": [
+      "Bongsu Jung",
+      "Wooil Kim"
+    ],
+    "year": 2026,
+    "abstract": "Self-conditioned (SC) end-to-end neural diarization (EEND) iteratively refines speaker predictions across layers. However, conventional layer-wise permutation invariant training (PIT) independently determines the optimal speaker permutation at each layer. This layer-specific permutation selection causes hierarchical permutation inconsistency (HPI), propagating permutation noise into the SC path and disrupting training stability. To resolve this, we propose two frameworks: Group-Wise PIT (GW-PIT) and Continuous Influence PIT (CI-PIT). While GW-PIT enforces a global permutation constraint, CI-PIT applies soft regularization by aggregating layer-wise cost matrices using Gaussian weighting. This promotes permutation consistency across the hierarchy while preserving local representation flexibi",
+    "doi": "10.21437/Interspeech.2026-1198",
+    "pdf_url": "https://arxiv.org/pdf/2611.37193v1",
+    "journal": "Proc. Interspeech 2026, pp. 5307-5311",
+    "url": "http://arxiv.org/abs/2611.37193v1",
+    "fetched_at": "2026-11-30T05:45:58.764041+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2611.36555v1",
+    "source": "arxiv",
+    "title": "Entropy-based coordination for maintenance tasks of an autonomous mobile robot system",
+    "authors": [
+      "Tapio Heikkilä",
+      "Eric Halbach",
+      "Jukka Koskinen",
+      "Janne Saukkoriipi"
+    ],
+    "year": 2026,
+    "abstract": "Maintenance tasks represent a potential area for applying multi-purpose Autonomous Mobile Robots (AMRs). Intelligent control and coordination of such a system is challenging and optimization methods are feasible only for small fleets. Decentralized control can provide flexibility and robustness, which are better applicable also for large fleets, though with less guaranteed performance. Our focus is on flexibility and robustness in task scheduling and task assignments and we use entropy as an indirect performance criterion for coordination, both at the system level (maximize entropy) and at the AMR level (minimize entropy). As a distributed coordination scheme, we use a modified contract negotiation protocol. We show preliminarily the feasibility of our approach with simulation results.",
+    "doi": "10.1109/INDIN51773.2022.9976070",
+    "pdf_url": "https://arxiv.org/pdf/2611.36555v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2611.36555v1",
+    "fetched_at": "2026-11-30T05:45:58.764462+00:00",
+    "material": "other"
   }
 ]
