@@ -16401,5 +16401,24 @@
     "url": "http://arxiv.org/abs/2611.36555v1",
     "fetched_at": "2026-11-30T05:45:58.764462+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "ss_10f8370cb189f420",
+    "source": "semantic_scholar",
+    "title": "Laser-Scribed Graphene Electronic Tongue: Point-of-Care Metabolic Risk Screening via Multivariate Electrochemical Fingerprints",
+    "authors": [
+      "Mario Soto Martinez",
+      "M. I. Maulana",
+      "L. N. Rizalputri",
+      "K. Salama"
+    ],
+    "year": 2026,
+    "abstract": "Urinary metabolic biomarkers collectively encode metabolic dysregulation, yet most point-of-care tools evaluate them in isolation. We present a four-electrode laser-scribed graphene (LSG) array that generates a multivariate electrochemical fingerprint from urine without analyte-specific recognition layers. Evaluated against synthetic urine spanning healthy to elevated metabolic risk, the system achieves binary discrimination with 87.5% LOO-CV accuracy (AUC 0.94, sensitivity 92%, specificity 75%), while ternary stratification yields 62.5% accuracy. Classification arises from the distributed array response rather than any single electrode or signal. This work demonstrates that disposable electrochemical arrays, based on cross-reactive materials, can support non-invasive metabolic screening a",
+    "doi": "10.1109/BioSensors67864.2026.11750030",
+    "pdf_url": "",
+    "journal": "2026 IEEE BioSensors Conference (BioSensors)",
+    "url": "https://www.semanticscholar.org/paper/10f8370cb189f420d69aee6e3738e0189a7bd0e5",
+    "fetched_at": "2026-12-01T13:45:40.425790+00:00",
+    "material": "other"
   }
 ]
