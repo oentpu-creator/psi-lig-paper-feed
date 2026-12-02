@@ -16420,5 +16420,242 @@
     "url": "https://www.semanticscholar.org/paper/10f8370cb189f420d69aee6e3738e0189a7bd0e5",
     "fetched_at": "2026-12-01T13:45:40.425790+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02320v1",
+    "source": "arxiv",
+    "title": "A Compact Continuum Source Inside the UX Tau A Cavity",
+    "authors": [
+      "Marie M. Rodríguez S.",
+      "Laura M. Pérez",
+      "Myriam Benisty",
+      "Sean M. Andrews",
+      "Jaehan Bae",
+      "John M. Carpenter"
+    ],
+    "year": 2026,
+    "abstract": "Large millimeter cavities in transition disks provide a clear setting in which to test how companions reshape the distribution of dust and gas. We present ALMA Band 6 observations at 70 mas resolution ($\\sim$10 au) of the transition disk UX Tau A that reveal a compact continuum source inside its central cavity, with a peak signal-to-noise ratio of $\\sim6.2$ and bounded by a bright dust ring at 36 au ($0.25''$). Kinematic modeling of the $^{12}$CO ($J=2-1$) emission shows that the compact continuum source is offset from the disk dynamical center, at a projected separation of $ρ= 0.041'' \\pm 0.005''$ ($5.8 \\pm 0.7$ au; PA $\\approx 301^\\circ$), corresponding to a deprojected orbital radius of $\\sim$7 au if the source is coplanar with the disk. A comprehensive suite of imaging tests shows that",
+    "doi": "10.3847/1538-3881/aec5e1",
+    "pdf_url": "https://arxiv.org/pdf/2612.02320v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.02320v1",
+    "fetched_at": "2026-12-02T19:41:43.580512+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02305v1",
+    "source": "arxiv",
+    "title": "TauFOS: Faint Object Spectrograph for the 2-Meter Alfred Jensch Telescope in Tautenburg, Germany",
+    "authors": [
+      "H. -P. Doerr",
+      "M. Ball",
+      "E. Guenther",
+      "F. Hoffmann",
+      "M. Kehr",
+      "T. Löwinger"
+    ],
+    "year": 2026,
+    "abstract": "The Tautenburg Faint Object Spectrograph (TauFOS) is a fibre fed, single object, low-resolution (R=2000) spectrograph for the blue wavelength range (370-540\\,nm), recently commissioned at the 2-meter Alfred Jensch Telescope (AJT) of Thüringer Landessternwarte (TLS) near Tautenburg, Germany. The instrument is based on a custom made, efficient transmission grating, custom collimator and camera optics, and a sensitivity enhanced CCD detector. The frontend unit deployed to the Nasmyth port of the AJT includes a fast tip-tilt corrector to stabilize light injection into the instrument fibre. A second and a third fibre carry sky background and light from a Hg-Ar lamp for simultaneous calibration. TauFOS in its current configuration achieves a calibration repeatability of about 3\\,km/s and a sky t",
+    "doi": "10.1117/12.3103531",
+    "pdf_url": "https://arxiv.org/pdf/2612.02305v1",
+    "journal": "Proc. SPIE, Vol. 14149, id. 141498W 9 pp. (2026)",
+    "url": "http://arxiv.org/abs/2612.02305v1",
+    "fetched_at": "2026-12-02T19:41:43.580580+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02279v1",
+    "source": "arxiv",
+    "title": "Cognitive-Biometric Recognition from Language Usage: A Feasibility Study",
+    "authors": [
+      "Neeti Pokhriyal",
+      "Kshitij Tayal",
+      "Ifeoma Nwogu",
+      "Venu Govindaraju"
+    ],
+    "year": 2026,
+    "abstract": "We propose a novel cognitive biometrics modality based on written language-usage of an individual. This is a feasibility study using Internet-scale blogs, with tens of thousands of authors to create a cognitive fingerprint for an individual. Existing cognitive biometric modalities involve learning from obtrusive sensors placed on human body. Our modality is based on the characteristic pattern of how individuals express their thoughts through written language. The problems of cognitive authentication (1:1 comparison of genuine versus impostor) and identification (1:n search) are formulated. We detail the algorithms to learn a classifier to distinguish between genuine and impostor classes (for authentication) and multiple classes (for identification). We conclude that a cognitive fingerprint",
+    "doi": "10.1109/TIFS.2016.2604213",
+    "pdf_url": "https://arxiv.org/pdf/2612.02279v1",
+    "journal": "IEEE Transactions on Information Forensics and Security, vol. 12, no. 1, pp. 134-143, Jan. 2017",
+    "url": "http://arxiv.org/abs/2612.02279v1",
+    "fetched_at": "2026-12-02T19:41:43.580651+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02121v1",
+    "source": "arxiv",
+    "title": "Phase sensing with the modified Mach-Zehnder Nuller",
+    "authors": [
+      "Romain Laugier",
+      "Lucas Labadie",
+      "Denis Defrère",
+      "Guillermo Martin",
+      "Marc-Antoine Martinod"
+    ],
+    "year": 2026,
+    "abstract": "Now, as the aim of ESA is set by the Voyage 2050 report on the characterization of rocky temperate exoplanets, nulling interferometry appears once again to be the only viable approach to fulfill this ambitious objective. Although nullers have diversified since 1978, their primary function has remained to exclude the on-axis stellar light while transmitting off-axis light to scientific outputs, and this remains effective only when the input beam phase can be precisely controlled. Reaching earth-like exoplanets at 10pc will require a control to the order of 1nm in piston and 0.1 percent in intensity. While a separate fringe tracker operating in a different band is assumed to be crucial for this purpose, the non-common path is a known limitation, lending value to beam-combiners that may offer",
+    "doi": "10.1117/12.3104938",
+    "pdf_url": "https://arxiv.org/pdf/2612.02121v1",
+    "journal": "Optical and Infrared Interferometry and Imaging X (Vol. 14148, 141482N), SPIE (2026)",
+    "url": "http://arxiv.org/abs/2612.02121v1",
+    "fetched_at": "2026-12-02T19:41:43.580775+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.01579v1",
+    "source": "arxiv",
+    "title": "Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy",
+    "authors": [
+      "T. S. Pinheiro",
+      "W. Rondan",
+      "M. F. Malateaux",
+      "M. Lozada",
+      "I. Y. Abe",
+      "R. M. N. de Assunçao"
+    ],
+    "year": 2026,
+    "abstract": "Titanium oxide (TiO2) is an excellent photocatalyst, under ultraviolet light irradiation, for the degradation of various organic pollutants. However, TiO2 is limited by its high band gap value (3.2 eV). To overcome this limitation, graphene oxide (GO) and its derivatives, with their high specific surface area and excellent light absorption properties, can enhance the efficiency of the photocatalytic properties of TiO2 nanotubes. In this study, a material with potential use in photocatalysis was prepared by thermally incorporating GO into titanium oxide nanotubes (TiO2NTs) using dip-coating deposition. The samples were characterized by Raman spectroscopy, field emission gun scanning electron microscopy (FEG-SEM), Fourier transform infrared spectroscopy (FTIR), Thermogravimetric analysis/dif",
+    "doi": "10.1007/s13538-025-01781-2",
+    "pdf_url": "https://arxiv.org/pdf/2612.01579v1",
+    "journal": "Brazilian Journal of Physics, 2025",
+    "url": "http://arxiv.org/abs/2612.01579v1",
+    "fetched_at": "2026-12-02T19:42:04.560849+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.01967v1",
+    "source": "arxiv",
+    "title": "Bragg-like periodically structured gratings for angular filtering in diffraction",
+    "authors": [
+      "Lucciano A. Letelier",
+      "Simas Melnikas",
+      "Julijanija Nikitina",
+      "Shih-Hui Gilbert Chang",
+      "Chia-Yuan Chang",
+      "Lina Grineviciute"
+    ],
+    "year": 2026,
+    "abstract": "We demonstrate a corrugated dielectric multilayer grating for spatial filtering of angular back-diffraction components directly in a diffracted beam. The transverse modulation profile and longitudinal Bragg stack form a two-dimensional reciprocal lattice with a Bragg-Littrow operating point. A reciprocal-space model and four-wave coupled-mode approximation identify the Bragg back-reflected, Littrow back-diffracted, and forward-diffracted channels, which strongly depend on the incidence angle. We engineer and fabricate the structure, measure its profiles, and optimize it by FDTD simulations. The measurements show strong angular-spectral redistribution near the predicted resonance, enabling angular filtering in back-diffraction in a compact configuration.",
+    "doi": "10.1016/j.optlaseng.2026.110300",
+    "pdf_url": "https://arxiv.org/pdf/2612.01967v1",
+    "journal": "Opt. Lasers Eng. 210 (2027) 110300",
+    "url": "http://arxiv.org/abs/2612.01967v1",
+    "fetched_at": "2026-12-02T19:42:10.869980+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.01821v1",
+    "source": "arxiv",
+    "title": "Encoding Call-by-Push-Value in the $π$-Calculus",
+    "authors": [
+      "Benjamin Bennetzen",
+      "Nikolaj Rossander Kristensen",
+      "Hans Hüttel",
+      "Peter Buus Steffensen"
+    ],
+    "year": 2026,
+    "abstract": "We define an encoding of a reduced call-by-push-value lambda-calculus (CBPV) into the internal pi-calculus. The encoding uses the restricted output discipline of the internal pi-calculus together with explicit handles for application and return, allowing CBPV substitution to be represented by name passing and replicated pointer processes. We prove an operational correspondence theorem for the encoding: every CBPV reduction is simulated by internal reductions of the encoded process, and every reduction sequence of an encoded process corresponds, up to weak bisimilarity, to a CBPV reduction. We also adapt Gorla's criteria for good encodings to the present setting and show that the encoding satisfies compositionality, name invariance, operational correspondence, divergence reflection, and suc",
+    "doi": "10.4204/EPTCS.458.3",
+    "pdf_url": "https://arxiv.org/pdf/2612.01821v1",
+    "journal": "EPTCS 458, 2026, pp. 17-34",
+    "url": "http://arxiv.org/abs/2612.01821v1",
+    "fetched_at": "2026-12-02T19:42:10.870122+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02239v1",
+    "source": "arxiv",
+    "title": "Fundamental groups of berberings of Peano continua",
+    "authors": [
+      "Adam Call",
+      "Logan Kennedy",
+      "Curtis Kent",
+      "Shogo Starr"
+    ],
+    "year": 2026,
+    "abstract": "Eda constructed an embedding of a space $X$ into a space $\\mathbb B X$ such that $\\mathbb B X$ is not semi-locally simply connected at any point of $X$ and $\\mathbb B X\\backslash X$ is a null sequence of arcs. We introduce a new approach to this construction and show that, up to homotopy equivalence, $\\mathbb X$ does not depend on the choices made in the construction. If $X$ is simply connected and locally simply connected, we show that the fundamental group of $\\mathbb B X$ is the quotient of the fundamental group of a one-dimensional space. Under the same hypotheses, we show that any homomorphism from $π_1(\\mathbb B X)$ to the Hawaiian earring group is induced by a continuous function provided it maps a dense set of the attached loops non-trivially.",
+    "doi": "10.1016/j.topol.2026.109948",
+    "pdf_url": "https://arxiv.org/pdf/2612.02239v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.02239v1",
+    "fetched_at": "2026-12-02T19:42:22.738639+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02141v1",
+    "source": "arxiv",
+    "title": "Flow-Focusing and Flow-Blurring: The In-Between Regime",
+    "authors": [
+      "Wayne Strasser",
+      "Nathaniel Morgan"
+    ],
+    "year": 2026,
+    "abstract": "The so called two fluid flow blurring atomizer induces strong interphase constructive interference in a pre mixing region upstream of the atomizer orifice, resulting in efficient atomization of viscous fuels. Its less energetic counterpart, the flow focusing atomizer, exists with different geometries and/or flow conditions. For a fixed geometry, lower gas flowrates and/or higher biofuel flowrates cause flow blurring behavior to revert to flow focusing. In doing so, the pre mixing region disappears, and atomization quality suffers. With the use of a previously validated Volume of Fluid (VOF) to Discrete Phase Modeling (DPM) methodology, a new flow regime is discovered which lives between flow focusing and flow blurring. This intermediate flow undulating mixing swirling regime replaces the m",
+    "doi": "10.2514/1.B40038",
+    "pdf_url": "https://arxiv.org/pdf/2612.02141v1",
+    "journal": "Journal of Propulsion and Power, 2026, 42(4):600-614",
+    "url": "http://arxiv.org/abs/2612.02141v1",
+    "fetched_at": "2026-12-02T19:42:22.738941+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.02427v1",
+    "source": "arxiv",
+    "title": "Exact virial relation linking kinetic correlation and total energy for approximate density functionals",
+    "authors": [
+      "Raina Y. Xu",
+      "Viktor N. Staroverov"
+    ],
+    "year": 2026,
+    "abstract": "We show that the self-consistent total energy $E$ obtained with common density-functional approximations obeys the virial relation $T_{\\rm s}+T_{\\rm c}=-E$ for atoms and stationary molecular geometries in the complete-basis-set limit, as though the functional were exact. Here, $T_{\\rm s}$ is the noninteracting kinetic energy and $T_{\\rm c}$ is the kinetic correlation energy defined by the uniform-coordinate-scaling response of the correlation functional. Although approximate correlation functionals are generally nonhomogeneous under this scaling, the coordinate-scaling expression for $T_{\\rm c}$ provides precisely the kinetic$\\unicode{x2013}$potential weighting required for the virial relation to hold. For nonstationary molecular geometries, the relation includes an additional nuclear-forc",
+    "doi": "10.1103/6xcl-jdgw",
+    "pdf_url": "https://arxiv.org/pdf/2612.02427v1",
+    "journal": "Phys. Rev. A 114, 052817 (2026)",
+    "url": "http://arxiv.org/abs/2612.02427v1",
+    "fetched_at": "2026-12-02T19:42:28.856464+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.01838v1",
+    "source": "arxiv",
+    "title": "Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies",
+    "authors": [
+      "Chenbo Gao",
+      "Jacqueline Hidalgo-Jiménez",
+      "Ho Truong Nam Hai",
+      "Chao Gao",
+      "Hui Huang",
+      "Kaveh Edalati"
+    ],
+    "year": 2026,
+    "abstract": "High-entropy perovskites offer a versatile platform for photocatalyst design due to their compositional flexibility, entropy stabilization, and inherent lattice strain. Black oxides are also considered promising candidates for photocatalysis due to their large light absorbance and abundant active sites. However, the integration of high-entropy photocatalysts and black oxides remains unexplored. Here, we introduce a black high-entropy perovskite, (Sr1/2Ba1/2)(Ti1/3Fe1/3Sn1/3)O3, based on ABO3-type BaTiO3, and synthesize it via two routes: high-pressure torsion (HPT) and the sol-gel. The substitution of trivalent Fe3+ with a d5 electronic configuration in the tetravalent B sites creates intrinsic oxygen vacancies (5.5%) responsible for the black color and large light absorption. Both synthes",
+    "doi": "10.1016/j.cej.2026.182771",
+    "pdf_url": "https://arxiv.org/pdf/2612.01838v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.01838v1",
+    "fetched_at": "2026-12-02T19:42:28.856711+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.01852v1",
+    "source": "arxiv",
+    "title": "MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting",
+    "authors": [
+      "Stefan Bischof",
+      "Florian Rötzer",
+      "Erwin Filtz",
+      "Josiane Xavier Parreira",
+      "Simon Steyskal",
+      "Stephan Strommer"
+    ],
+    "year": 2026,
+    "abstract": "Manufacturing quality troubleshooting in discrete production requires integrating knowledge and evidence from quality management, process data, and production context, which are typically isolated in separate information silos. This fragmentation makes root-cause analysis time-consuming, expert-dependent, and difficult to trace. We introduce MQTO, the Manufacturing Quality Troubleshooting Ontology, a connector ontology that semantically links these silos through a bridging metric concept. Derived from an industrial use case and developed using the Linked Open Terms methodology, MQTO aligns with established vocabularies for procedural knowledge, sensor data, and production context. Evaluation results, covering syntactic and logical validation, FAIRness assessment (FOOPS! score: 91%), and co",
+    "doi": "10.1007/978-3-032-42026-8_27",
+    "pdf_url": "https://arxiv.org/pdf/2612.01852v1",
+    "journal": "LNCS 17127 (2027) 569-587",
+    "url": "http://arxiv.org/abs/2612.01852v1",
+    "fetched_at": "2026-12-02T19:42:46.818196+00:00",
+    "material": "other"
   }
 ]
