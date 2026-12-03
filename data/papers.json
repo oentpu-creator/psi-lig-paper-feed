@@ -16657,5 +16657,23 @@
     "url": "http://arxiv.org/abs/2612.01852v1",
     "fetched_at": "2026-12-02T19:42:46.818196+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.03755v1",
+    "source": "arxiv",
+    "title": "Destruction of Anderson localization by Kerr nonlinearity in non-Hermitian disordered lattices",
+    "authors": [
+      "Burcu Yılmaz",
+      "Cem Yuce",
+      "Ceyhun Bulutay"
+    ],
+    "year": 2026,
+    "abstract": "Weak Kerr-type nonlinearity is known to destroy Anderson localization in Hermitian disordered lattices, leading to the spreading of initially localized wave packets. However, the interplay of disorder, nonlinearity, and asymmetric transport in non-Hermitian systems remains largely unexplored. Here, we investigate this question using a nonlinear Hatano-Nelson model with onsite disorder. Starting from an Anderson-localized regime in the linear limit, we examine the time evolution of an initially localized excitation. While the linear system exhibits saturation of the second moment, confirming localization, the introduction of nonlinearity leads to unbounded growth, with a subdiffusive regime followed by super-ballistic spreading, signaling delocalization. Alongside the second moment, higher-",
+    "doi": "10.1103/pglr-th5k",
+    "pdf_url": "https://arxiv.org/pdf/2612.03755v1",
+    "journal": "Phys. Rev. Res. 8, 043211 (2026)",
+    "url": "http://arxiv.org/abs/2612.03755v1",
+    "fetched_at": "2026-12-03T23:16:22.375515+00:00",
+    "material": "other"
   }
 ]
