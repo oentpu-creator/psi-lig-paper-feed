@@ -16675,5 +16675,178 @@
     "url": "http://arxiv.org/abs/2612.03755v1",
     "fetched_at": "2026-12-03T23:16:22.375515+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.06144v1",
+    "source": "arxiv",
+    "title": "From the flash to the wind. Following up the environmental response to the S255IR NIRS 3 accretion burst",
+    "authors": [
+      "A. Caratti o Garatti",
+      "B. Stecklum",
+      "R. Fedriani",
+      "R. Cesaroni",
+      "A. Sanna",
+      "L. Moscadelli"
+    ],
+    "year": 2026,
+    "abstract": "We investigate the evolution of the accretion burst in S255 NIRS 3, mapping the propagation of the outburst through the circumstellar environment and characterising the physical changes triggered by this event. We employed multi-epoch medium-resolution NIR IFU data from SINFONI and NIFS (J, H, and K bands). By comparing on-source spectra (disc nearly edge-on) with spectra from the redshifted outflow cavity (disc nearly face-on in scattered light; $i \\sim 20^\\circ$), we probed the temporal response of different circumstellar regions using both lines and the continuum. On-source Br$γ$ and K-band continuum emission act as nearly instantaneous tracers of the accretion engine, following an exponential decay. Conversely, the on-source H$_2$ emission, tracing the wind, increases by an order of ma",
+    "doi": "10.1051/0004-6361/202662978",
+    "pdf_url": "https://arxiv.org/pdf/2612.06144v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.06144v1",
+    "fetched_at": "2026-12-04T12:29:47.356280+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.04543v1",
+    "source": "arxiv",
+    "title": "Refractory solid condensation detected in an embedded protoplanetary disk",
+    "authors": [
+      "Melissa K. McClure",
+      "Merel van't Hoff",
+      "Logan Francis",
+      "Edwin Bergin",
+      "Will R. M. Rocha",
+      "J. A. Sturm"
+    ],
+    "year": 2026,
+    "abstract": "Terrestrial planets and small bodies in our Solar System are theorized to have assembled from interstellar solids mixed with rocky solids that precipitated from a hot, cooling gas (McDonough et al. 1995, Lodders 2003). The first high-temperature minerals to re-condense from this gaseous reservoir start the clock on planet formation (Connelly et al. 2012, Lichtenberg et al. 2023). However, the production mechanism of this initial hot gas and its importance to planet formation in other systems are unclear. We report here the astronomical detection of this t=0 moment, capturing the building blocks of a new planetary system beginning its assembly. The young protostar HOPS-315 is observed at infrared and millimeter wavelengths with the James Webb Space Telescope (JWST) and the Atacama Large Mil",
+    "doi": "10.1038/s41586-025-09163-z",
+    "pdf_url": "https://arxiv.org/pdf/2612.04543v1",
+    "journal": "2025, Nature, Volume 643, Issue 8072, pp. 649-653",
+    "url": "http://arxiv.org/abs/2612.04543v1",
+    "fetched_at": "2026-12-04T12:29:52.815230+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.05774v1",
+    "source": "arxiv",
+    "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+    "authors": [
+      "Hernan Huwyler"
+    ],
+    "year": 2026,
+    "abstract": "Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for predictive, generative, and agentic AI. Practitioners can filter and adapt it to their organizations. The workbook separates 27 company-wide governance responsibilities from 158 project- and process-specific activities across ten lifecycle stages, from business case to retirement. It uses 18 roles and assigns one Responsible role and a different Accountable role to each activity. A single inventory includes applicability flags for all three AI system types; each activity is marked Yes or Conditional for each type. Th",
+    "doi": "10.5281/zenodo.24785894",
+    "pdf_url": "https://arxiv.org/pdf/2612.05774v1",
+    "journal": "Open Research Europe (ORE, 2026)",
+    "url": "http://arxiv.org/abs/2612.05774v1",
+    "fetched_at": "2026-12-04T12:30:15.041296+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.05828v1",
+    "source": "arxiv",
+    "title": "Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows",
+    "authors": [
+      "Azmi Haider",
+      "Hussen Abu Hamad",
+      "Dan Rosenbaum"
+    ],
+    "year": 2026,
+    "abstract": "Neural Processes (NPs) provide a flexible framework for learning distributions over functions from sparse observations. Existing approaches often face a tradeoff between expressive uncertainty modeling and efficient inference. We address this challenge with a unified flow-based framework for Neural Processes. First, we introduce Flow Neural Processes (FlowNP), which formulates conditional function generation through flow matching and learns conditional probability flows over arbitrary context and target sets. FlowNP enables coherent posterior sampling and likelihood estimation while achieving state-of-the-art performance across standard NP benchmarks. However, sample generation requires iterative ODE integration, resulting in increased inference costs. To address this limitation, we introd",
+    "doi": "10.1088/2632-2153/aec9c0",
+    "pdf_url": "https://arxiv.org/pdf/2612.05828v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.05828v1",
+    "fetched_at": "2026-12-04T12:30:30.906094+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.05510v1",
+    "source": "arxiv",
+    "title": "Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks",
+    "authors": [
+      "Julius Schlapbach",
+      "Michail A. Makridis",
+      "Anastasios Kouvelas"
+    ],
+    "year": 2026,
+    "abstract": "Congestion on highway networks entails substantial societal costs in terms of travel time, safety, and emissions, rendering an accurate mathematical description of the underlying spatio-temporal dynamics essential for the development of effective mitigation strategies. Macroscopic flow models address this need by treating traffic as a compressible fluid governed by aggregate state variables. As a result of their low computational complexity and applicability to large-scale scenarios with long time horizons, they are widely employed in traffic analysis and the design of control strategies such as ramp metering and variable speed limits. Despite the large number of contributions in model calibration, validation, and benchmarking, open-source implementations that make multiple macroscopic tra",
+    "doi": "10.3929/ethz-c-000810388",
+    "pdf_url": "https://arxiv.org/pdf/2612.05510v1",
+    "journal": "26th Swiss Transport Research Conference (STRC 2026), Ascona, Switzerland, May 2026",
+    "url": "http://arxiv.org/abs/2612.05510v1",
+    "fetched_at": "2026-12-04T12:30:30.906198+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "ss_4766feb233e36458",
+    "source": "semantic_scholar",
+    "title": "Hybrid Bi/AuNP-enabled laser-induced graphene sensor for flexible and simultaneous detection of Zn²⁺ and Cd²⁺ in seawater and soil samples",
+    "authors": [
+      "Neha",
+      "Mansoor Ahmad",
+      "Brij Briz Mohan",
+      "Bao-Li Wang",
+      "Wei Sun"
+    ],
+    "year": 2026,
+    "abstract": "",
+    "doi": "10.1007/s00604-026-08102-7",
+    "pdf_url": "",
+    "journal": "Microchimica Acta",
+    "url": "https://www.semanticscholar.org/paper/4766feb233e36458c5a5938eae20862b9aa6cca8",
+    "fetched_at": "2026-12-04T12:30:31.694995+00:00",
+    "material": "LIG"
+  },
+  {
+    "paper_id": "ss_606d52e0b10c16df",
+    "source": "semantic_scholar",
+    "title": "Portable laser-induced graphene sensor for trace picric acid detection in water",
+    "authors": [
+      "Ankita Patil",
+      "Arindam Kushagra",
+      "Bvvsn Prabhakar Rao",
+      "S. Dubey",
+      "Sanket Goel"
+    ],
+    "year": 2026,
+    "abstract": "A portable electrochemical sensor based on laser-induced graphene (LIG) electrodes modified with graphene/PEDOT:PSS [Poly(3,4-ethylenedioxythiophene) polystyrene sulfonate] hybrid ink is developed for the trace-level detection of picric acid in water. The structural and compositional characterization of the LIG is performed using scanning electron microscopy, and energy-dispersive x-ray spectroscopy, confirming the successful formation of a conductive graphene network. The working electrode is further modified with graphene/PEDOT:PSS hybrid ink to enhance electrochemical performance. At neutral pH, the sensor exhibited two linear detection ranges of 25–500 nM and 1–25 µM, with corresponding limits of detection of 50 nM and 3.8 µM, respectively. Selectivity studies are conducted using commo",
+    "doi": "10.1088/1361-6528/aeace7",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6528/aeace7/pdf",
+    "journal": "Nanotechnology",
+    "url": "https://www.semanticscholar.org/paper/606d52e0b10c16df5c5304756abaf44571ca6cb0",
+    "fetched_at": "2026-12-04T12:30:31.695016+00:00",
+    "material": "LIG"
+  },
+  {
+    "paper_id": "ss_8ad045df32b4327d",
+    "source": "semantic_scholar",
+    "title": "WoundMx: multiplexed detection of wound infection biomarkers with a multimodal sensor system based on laser-induced graphene",
+    "authors": [
+      "Heshmat Asgharian",
+      "Vinay Kammarchedu",
+      "Scott J. Gu",
+      "Aida Ebrahimi"
+    ],
+    "year": 2025,
+    "abstract": "Multiplexed monitoring of wound biomarkers is essential for early detection of infection, inflammation, and assessment of healing. However, existing biosensors lack the sensitivity, specificity, and integration required for clinical needs. We developed a portable multimodal sensing chip to simultaneously detect multiple wound-relevant biomarkers. Specifically, the device integrates laser-induced graphene (LIG) electrodes for differential pulse voltammetry-based detection of uric acid and phenazine-1-carboxylic acid (a biomarker of Pseudomonas aeruginosa), open-circuit potential reading of pH using polyaniline-modified LIG, and a LIG-based extended-gate field effect transistor for detecting interleukin-6. We validated the devices in phosphate-buffered saline and wound simulating medium and ",
+    "doi": "10.1038/s41699-025-00646-1",
+    "pdf_url": "https://www.nature.com/articles/s41699-025-00646-1_reference.pdf",
+    "journal": "Npj 2d Materials and Applications",
+    "url": "https://www.semanticscholar.org/paper/8ad045df32b4327dc9f5db2a93263429f952b008",
+    "fetched_at": "2026-12-04T12:30:31.695047+00:00",
+    "material": "LIG"
+  },
+  {
+    "paper_id": "arxiv_2612.05456v1",
+    "source": "arxiv",
+    "title": "Activated Cellulose-Enabled Multilayer Fluorinated Polyimide Film for High-Temperature Energy Storage",
+    "authors": [
+      "Yao Su",
+      "Xin Yang",
+      "Yongbo Fan",
+      "Weijia Wang",
+      "Huiqing Fan"
+    ],
+    "year": 2026,
+    "abstract": "High-temperature polymer dielectrics are attractive for capacitive energy storage, yet their performance is often constrained by the trade-off between relative permittivity and breakdown strength. Here, a functional trilayer film is developed using cellulose-fluorinated polyimide shield and KNbO3/fluorinated polyimide core to improve polarization and high-field insulation simultaneously. Hydrogen-bonding interactions between cellulose and FPI improve the thermomechanical stability, while the KNbO3 platelets enhance dielectric polarization. Meanwhile, the multilayer interfaces redistribute the local electric field and retard electrical-tree propagation. The optimized trilayer film delivers a discharged energy density 4.53 J cm-3 at 200 °C, with the charge-discharged efficiency over 90% at 1",
+    "doi": "10.1016/j.est.2026.125457",
+    "pdf_url": "https://arxiv.org/pdf/2612.05456v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.05456v1",
+    "fetched_at": "2026-12-04T12:30:49.185170+00:00",
+    "material": "other"
   }
 ]
