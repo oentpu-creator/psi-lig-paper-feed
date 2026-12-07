@@ -16848,5 +16848,68 @@
     "url": "http://arxiv.org/abs/2612.05456v1",
     "fetched_at": "2026-12-04T12:30:49.185170+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.07166v1",
+    "source": "arxiv",
+    "title": "3D gaussian splatting in construction - fundamentals and applications",
+    "authors": [
+      "Niels Bartels",
+      "Urs Riedlinger",
+      "Georgios Toubekis",
+      "Philipp Hagedorn",
+      "Patrick Herbers",
+      "Fabio Pinto da Silva"
+    ],
+    "year": 2026,
+    "abstract": "3D Gaussian Splatting (3DGS) has rapidly emerged as a volumetric rendering technique that reconstructs photorealistic, real-time-navigable scenes from ordinary images or video, offering a low-cost and accessible alternative to established reality-capture methods such as terrestrial laser scanning, LiDAR, and photogrammetry. Its potential for the Architecture, Engineering, Construction and Operations (AECO) sector, however, remains underexplored. This paper combines a systematic literature review following the PRISMA 2020 guidelines with a multiple-case study to clarify the fundamentals of 3DGS and to assess its applications across the building lifecycle. Screening 4,326 unique records yielded 74 studies, which were grouped into ten application themes; cultural heritage, building reconstruc",
+    "doi": "10.36680/j.itcon.2026.060",
+    "pdf_url": "https://arxiv.org/pdf/2612.07166v1",
+    "journal": "ITcon 31 (2026), 1484-1529",
+    "url": "http://arxiv.org/abs/2612.07166v1",
+    "fetched_at": "2026-12-07T05:48:27.953593+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.06951v1",
+    "source": "arxiv",
+    "title": "Suppression of Charge Density Wave in Single Layer TiSe2 by Interfacial Effect",
+    "authors": [
+      "Yongqing Cai",
+      "Zixuan Wu",
+      "Yunlong Liu",
+      "Ruohan Lv",
+      "Jingya Guo",
+      "Zixuan Ning"
+    ],
+    "year": 2026,
+    "abstract": "The stability of charge density wave (CDW) in the two-dimensional limit offers crucial insights into strongly correlated electronic systems. Although reducing material dimensionality effectively modulates CDW states, the influence of the substrate interface remains pivotal and warrants further investigation. In this study, we examine the evolution of CDW order in epitaxially grown single layer TiSe2 on different substrates. We observe that the 2 by 2 CDW order persists in single layer TiSe2 on bilayer graphene, yet it becomes suppressed when the material is interfaced with an SrTiO3(111) substrate. Notably, the CDW order is fully restored in bilayer TiSe2 films grown on SrTiO3(111) substrates. Through comparative analysis of the growth mode, thermal stability, and electron doping in TiSe2/",
+    "doi": "10.1063/5.0306133",
+    "pdf_url": "https://arxiv.org/pdf/2612.06951v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.06951v1",
+    "fetched_at": "2026-12-07T05:48:27.953800+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.06949v1",
+    "source": "arxiv",
+    "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
+    "authors": [
+      "Jingya Guo",
+      "Yongqing Cai",
+      "Yunlong Liu",
+      "Zixuan Wu",
+      "Zixuan Ning",
+      "Ruohan Lv"
+    ],
+    "year": 2026,
+    "abstract": "Laser-induced nonequilibrium dynamics in high-temperature superconductors offer a non-destructive approach to perturb the electronic, spin, and lattice degrees of freedom, and are essential for the development of next-generation high-performance devices. In this work, we fabricated high-quality YBCO thin films via pulsed laser deposition and systematically investigated their photoresponse under visible-light irradiation, integrating results from thickness-dependent, wavelength-dependent, and magnetic field-modulated experiments. Notably, the superconducting transition temperature of the YBCO films exhibits two distinct dome-shaped regions with dual maxima as a function of laser irradiation power.",
+    "doi": "10.1063/5.0326529",
+    "pdf_url": "https://arxiv.org/pdf/2612.06949v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.06949v1",
+    "fetched_at": "2026-12-07T05:48:27.953842+00:00",
+    "material": "other"
   }
 ]
