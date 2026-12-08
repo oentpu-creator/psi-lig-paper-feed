@@ -16911,5 +16911,116 @@
     "url": "http://arxiv.org/abs/2612.06949v1",
     "fetched_at": "2026-12-07T05:48:27.953842+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.11340v1",
+    "source": "arxiv",
+    "title": "Techniques for taming temporal graphs",
+    "authors": [
+      "Kitty Meeks"
+    ],
+    "year": 2026,
+    "abstract": "Temporal graphs, in which the vertex-set remains fixed but the edge-set is subject to discrete changes over time, provide a useful formalism for modelling many real-world datasets, from social networks to transport networks. However, many fundamental concepts and results in graph theory do not transfer in a natural way to the temporal setting, and, in particular, even basic algorithmic questions become much more computationally challenging. In this article, we provide an overview of recent attempts to identify tractable cases for computational problems on temporal graphs, via the framework of parameterised complexity, and reflect on the major challenges in addressing this goal.",
+    "doi": "10.1017/9781009766012",
+    "pdf_url": "https://arxiv.org/pdf/2612.11340v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.11340v1",
+    "fetched_at": "2026-12-08T09:26:26.083615+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.10842v1",
+    "source": "arxiv",
+    "title": "From Push to Pull: Rethinking Explanation Delivery in Automated Driving",
+    "authors": [
+      "Jan Hilbert",
+      "Celine Conzen",
+      "Philipp Wintersberger",
+      "Patrick Ebel"
+    ],
+    "year": 2026,
+    "abstract": "Explanations in automated driving can increase user trust and system understanding. However, to be effective, rather than interrupting, explanations must be delivered at the right time. Accordingly, most research asks when to push explanations to the user. However, this leaves a more fundamental question open: Should the vehicle decide when to explain, or should users pull explanations when needed? To answer this question, we conduct a within-subjects study (N = 29) in a fully automated driving scenario, comparing no explanations to multimodal push explanations and pull explanations requested via the center-stack touchscreen.   Both strategies improve system understanding without increasing workload, but only pull explanations increase trust. These effects generalize across users, with mod",
+    "doi": "10.1145/3817122.3872905",
+    "pdf_url": "https://arxiv.org/pdf/2612.10842v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.10842v1",
+    "fetched_at": "2026-12-08T09:26:55.431013+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.11275v1",
+    "source": "arxiv",
+    "title": "Time-dependent population statistics of gravitational-wave driven compact binaries",
+    "authors": [
+      "Vincenzo Pierro",
+      "Alessandro D. A. M. Spallicci"
+    ],
+    "year": 2026,
+    "abstract": "We develop a fully time-dependent analytical framework for the statistical evolution of compact binary populations driven by gravitational-wave emission. Starting from the non-stationary continuity equation in the period-eccentricity phase space, we derive an exact solution via the method of characteristics, exploiting the solvability in analytic closed--form of the Peters--Mathews equations. The population density is expressed as a causal hereditary integral of the formation history, while accounting for the compression or dilation of phase-space volume induced by the gravitational--wave--driven inspiral. Moreover, the framework is extended to the cosmological context to handle redshift and time-dilation effects. This formulation generalises the current classical steady-state population s",
+    "doi": "10.1088/1361-6382/aeca9b",
+    "pdf_url": "https://arxiv.org/pdf/2612.11275v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.11275v1",
+    "fetched_at": "2026-12-08T09:27:05.439974+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.11181v1",
+    "source": "arxiv",
+    "title": "Pressure-induced superconductivity in 2H-TaS$_2$ with dilute magnetic Mn intercalation",
+    "authors": [
+      "Xiangzhuo Xing",
+      "Na Zuo",
+      "Xiangyu Li",
+      "Jiajia Feng",
+      "Guanghao Liang",
+      "Xiaolei Yi"
+    ],
+    "year": 2026,
+    "abstract": "Magnetic intercalation offers a powerful strategy for tuning the physical properties of layered transition-metal dichalcogenides, yet its impact on pressure-induced superconductivity remains largely unexplored. Here, we report pressure-induced superconductivity in nonstoichiometric, dilute Mn-intercalated 2H-TaS$_2$, namely 2H-Mn$_{0.089}$TaS$_2$, whose ambient-pressure ground state is a cluster spin glass. 2H-Mn$_{0.089}$TaS$_2$ predominantly retains the parent 2H framework without forming the ordered Mn superlattices typical of 1/3 or 1/4 intercalation. In contrast to pristine 2H-TaS$_2$, no superconducting transition is detected in the low- and intermediate-pressure regime in 2H-Mn$_{0.089}$TaS$_2$, consistent with pair breaking by Mn-derived local moments, with additional contributions",
+    "doi": "10.1103/k29y-h6km",
+    "pdf_url": "https://arxiv.org/pdf/2612.11181v1",
+    "journal": "Phys. Rev. B 114, L320503 (2026)",
+    "url": "http://arxiv.org/abs/2612.11181v1",
+    "fetched_at": "2026-12-08T09:27:05.440214+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.10540v1",
+    "source": "arxiv",
+    "title": "X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation",
+    "authors": [
+      "Minjae Lee",
+      "Ilhwan Ha",
+      "Sang-Min Choi",
+      "Gun-Woo Kim",
+      "Suwon Lee"
+    ],
+    "year": 2026,
+    "abstract": "Moving object segmentation (MOS) is foundational for autonomous vehicle safety. However, the increasing diversity of LiDAR sensors creates a significant domain shift problem, causing models trained on one sensor to perform poorly when deployed on another. A naive approach of training on combined data from heterogeneous sensors leads to a biased model that favors high-density sensors while failing on sparse, low-resolution sensors. To address this issue, we propose X-MOS, a novel generalization framework based on multi-teacher knowledge distillation. X-MOS generates sensor-specific expert teacher models and employs a sensor-aware knowledge distillation strategy. This strategy uses the sensor type as privileged information to activate the most appropriate teacher at each training step, provi",
+    "doi": "10.1109/ICRA57385.2026.11696227",
+    "pdf_url": "https://arxiv.org/pdf/2612.10540v1",
+    "journal": "2026 IEEE International Conference on Robotics and Automation (ICRA), pp. 4818-4825, 2026",
+    "url": "http://arxiv.org/abs/2612.10540v1",
+    "fetched_at": "2026-12-08T09:28:08.806383+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.10136v1",
+    "source": "arxiv",
+    "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+    "authors": [
+      "Jaesung Lee",
+      "Sungwoo Park",
+      "Donghyun Hwang"
+    ],
+    "year": 2026,
+    "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generation (FG) module converts tactile readings from the operator's fingertips into supplementary joint angl",
+    "doi": "10.1109/IROS61738.2026.11777583",
+    "pdf_url": "https://arxiv.org/pdf/2612.10136v1",
+    "journal": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "url": "http://arxiv.org/abs/2612.10136v1",
+    "fetched_at": "2026-12-08T09:28:08.806543+00:00",
+    "material": "other"
   }
 ]
