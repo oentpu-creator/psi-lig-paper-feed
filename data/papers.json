@@ -17022,5 +17022,22 @@
     "url": "http://arxiv.org/abs/2612.10136v1",
     "fetched_at": "2026-12-08T09:28:08.806543+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.13355v1",
+    "source": "arxiv",
+    "title": "First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications",
+    "authors": [
+      "Pedro H. Souza",
+      "Walter Orellana"
+    ],
+    "year": 2026,
+    "abstract": "Precise molecular-scale gas sensing relies on detecting subtle perturbations in the host material's electronic states and optical excitations induced by guest adsorption. Here, we combine hybrid density functional theory and time-dependent Hartree-Fock calculations to investigate the structural, electronic, and optical response of the MOF-5 metal-organic framework [Zn$_4$O(BDC)$_3$, BDC = benzodicarboxylate] for detecting toxic gases (CO, CO$_2$, NO, NO$_2$, SO$_2$) and common atmospheric species (N$_2$, O$_2$, H$_2$O). Although the physisorption of NO, NO$_2$, SO$_2$, and O$_2$ is weak, dominated by dispersive interactions with adsorption energies ranging from $-0.16$ to $-0.26$~eV, these molecules induce discrete in-gap states that generate strong and selective optical features in the vi",
+    "doi": "10.1016/j.commatsci.2025.114351",
+    "pdf_url": "https://arxiv.org/pdf/2612.13355v1",
+    "journal": "Computational Materials Science 262, 114351 (2026)",
+    "url": "http://arxiv.org/abs/2612.13355v1",
+    "fetched_at": "2026-12-09T09:09:00.537362+00:00",
+    "material": "other"
   }
 ]

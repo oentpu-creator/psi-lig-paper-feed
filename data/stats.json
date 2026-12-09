@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-08T09:28:42.129335+00:00",
-  "total": 870,
-  "new_today": 6,
+  "last_run": "2026-12-09T09:09:00.552708+00:00",
+  "total": 871,
+  "new_today": 1,
   "by_material": {
-    "other": 551,
+    "other": 552,
     "LIG": 158,
     "PSi": 161
   }
