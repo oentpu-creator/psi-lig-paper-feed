@@ -17039,5 +17039,43 @@
     "url": "http://arxiv.org/abs/2612.13355v1",
     "fetched_at": "2026-12-09T09:09:00.537362+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.15323v1",
+    "source": "arxiv",
+    "title": "Proceedings: Fast optical transients from non-explosive white-dwarf mergers",
+    "authors": [
+      "M. M. Ridha Fathima",
+      "A. M. R. Almeida",
+      "M. Das",
+      "M. Bulla",
+      "J. G. Coelho",
+      "C. Guidorzi"
+    ],
+    "year": 2026,
+    "abstract": "Following a double white dwarf (DWD) non-explosive merger, there are three possible post-merger central remnants: 1) a stable sub-Chandrasekhar WD; 2) a rapidly rotating super-Chandrasekhar WD; 3) a neutron star (NS). We here focus on the latter case. Even if non-explosive, matter is ejected during the final merger phase, producing a post-merger transient powered by cooling and energy injected from the central newborn NS via magnetic dipole radiation, which depends on the dipole factor $D = B_d^2/P_0^4$, with $B_d$ and $P_0$ being the surface magnetic field strength and initial rotation period. Observations of these transients will provide direct evidence of non-explosive DWD mergers, characterize the remnants and progenitor parameters, and constrain the fraction of explosive versus non-ex",
+    "doi": "10.1134/S1063772926701404",
+    "pdf_url": "https://arxiv.org/pdf/2612.15323v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.15323v1",
+    "fetched_at": "2026-12-10T12:32:10.149117+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.15044v1",
+    "source": "arxiv",
+    "title": "An Optical Coupling-Based Method for Catheter Shape Sensing Using Multicore Optical Fiber",
+    "authors": [
+      "Argyris Stasinakis",
+      "Panagiotis Vartholomeos"
+    ],
+    "year": 2026,
+    "abstract": "This work presents a bending estimation method based on a multicore optical fiber for shape sensing applications. The proposed approach exploits bending-induced variations of the optical coupling between the central core and the surrounding outer cores of a multicore fiber. These coupling variations produce measurable optical power redistribution across the outer cores, enabling the estimation of both curvature and bending direction. A mathematical model is developed to relate the optical response of each core to the induced bending, enabling the extraction of curvature through a normalized parameter and known fiber geometry. An experimental setup was implemented to validate the proposed method under controlled bending conditions. Signal processing techniques were applied to the acquired d",
+    "doi": "10.1109/JSEN.2026.3731840",
+    "pdf_url": "https://arxiv.org/pdf/2612.15044v1",
+    "journal": "A. N. Stassinakis and P. Vartholomeos, \"An Optical Coupling-Based Method for Catheter Shape Sensing Using Multicore Optical Fiber,\" in IEEE Sensors Journal, vol. 26, no. 21, pp. 32292-32300, 1 Nov.1, 2026",
+    "url": "http://arxiv.org/abs/2612.15044v1",
+    "fetched_at": "2026-12-10T12:32:10.149408+00:00",
+    "material": "other"
   }
 ]
