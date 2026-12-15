@@ -17077,5 +17077,45 @@
     "url": "http://arxiv.org/abs/2612.15044v1",
     "fetched_at": "2026-12-10T12:32:10.149408+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "ss_207db2f0335cce5e",
+    "source": "semantic_scholar",
+    "title": "In-Situ Controllable Fabrication and Performance of Laser-Induced Graphene Flexible Sensors for Human Motion Monitoring",
+    "authors": [
+      "Jun Zhang",
+      "Ping-An Yang",
+      "Fang He",
+      "Hao-Chuan Wan",
+      "Yi Lu"
+    ],
+    "year": 2026,
+    "abstract": "Graphene-based resistive sensors exhibit excellent sensing performance, but face challenges in terms of uniformity, stability, and large-scale fabrication. To address these issues, in this study, we blade-coated a PI/PDMS precursor on the fabric surface and constructed graphene via in situ laser induction, thereby effectively improving the preparation efficiency and stability of graphene. Meanwhile, the influence of the PI-to-PDMS ratio on the performance of the laser-induced graphene resistive sensor was investigated. It was found that at a PI-to-PDMS ratio of 1:3, the formed graphene showed the fewest defects and the highest graphene proportion, which originated from its good fluidity, compatibility, and crosslinking density. Experimental results demonstrate that the sensor exhibits favo",
+    "doi": "10.3390/s26216886",
+    "pdf_url": "https://doi.org/10.3390/s26216886",
+    "journal": "Sensors (Basel, Switzerland)",
+    "url": "https://www.semanticscholar.org/paper/207db2f0335cce5e1a2ef7c36ae25a2f6afcfc84",
+    "fetched_at": "2026-12-15T17:59:19.382610+00:00",
+    "material": "LIG"
+  },
+  {
+    "paper_id": "arxiv_2612.22313v1",
+    "source": "arxiv",
+    "title": "Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking",
+    "authors": [
+      "Fuling Lin",
+      "Junjie Ye",
+      "Zhiqiang Chen",
+      "Changhong Fu",
+      "Peng Lu"
+    ],
+    "year": 2026,
+    "abstract": "Event-based cameras offer promising potential for object tracking due to their high temporal resolution and low latency. However, the sparse and asynchronous nature of event streams makes it nontrivial to construct effective representations for event-only tracking. Existing methods predominantly rely on handcrafted event encodings, which are agnostic to downstream tracking objectives and often fail to fully exploit the temporal structure of events. In this work, we show that variations in tracking objectives fundamentally affect how event information should be represented, motivating the need for a task-adaptive event representation. We propose a novel Event Perturbation Field (EPF), a learnable and stackable event representation that enables end-to-end optimization of event features for o",
+    "doi": "10.1109/LRA.2026.3709582",
+    "pdf_url": "https://arxiv.org/pdf/2612.22313v1",
+    "journal": "IEEE Robotics and Automation Letters, vol. 11, no. 8, pp. 9883-9890, Aug. 2026",
+    "url": "http://arxiv.org/abs/2612.22313v1",
+    "fetched_at": "2026-12-15T17:59:37.807485+00:00",
+    "material": "other"
   }
 ]
