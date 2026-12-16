@@ -17117,5 +17117,117 @@
     "url": "http://arxiv.org/abs/2612.22313v1",
     "fetched_at": "2026-12-15T17:59:37.807485+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.24901v1",
+    "source": "arxiv",
+    "title": "Three-dimensional modal and non-modal stability of the asymptotic suction boundary layer over porous and poroelastic walls: the reach of Squire's theorem",
+    "authors": [
+      "Ressa Octavianty",
+      "Triwanto Simanjuntak"
+    ],
+    "year": 2026,
+    "abstract": "The three-dimensional modal and non-modal stability of the asymptotic suction boundary layer (ASBL) is computed over rigid, porous and poroelastic walls from the modified Orr-Sommerfeld equation. The rigid wall is the reference: at $β= 0$ the critical Reynolds number and streamwise wavenumber $(Re_{c}, α_{c}) = (54378.7, 0.1555)$ agree with the hypergeometric-function values of Yalcin et al. to within $0.0001\\%$ in $Re_{c}$, and the $β$ sweep, over which $Re_{c}$ rises by a factor of $2.32$, is the exact re-minimized image of the two-dimensional neutral curve under Squire's theorem -- verified reference data. A poroelastic (compliant, permeable) wall with frequency-dependent admittance maps oblique modes onto a two-dimensional problem over a different, stiffer wall, and no Squire theorem f",
+    "doi": "10.1063/5.0349125",
+    "pdf_url": "https://arxiv.org/pdf/2612.24901v1",
+    "journal": "Phys. Fluids 38, 124114 (2026)",
+    "url": "http://arxiv.org/abs/2612.24901v1",
+    "fetched_at": "2026-12-16T10:48:19.737825+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.24852v1",
+    "source": "arxiv",
+    "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+    "authors": [
+      "Ivana Ragusa",
+      "Pasquale Vitale",
+      "Lorenzo Rettori",
+      "Laura Fiorini",
+      "Antonio Ferritto",
+      "Stefania D'Agostini"
+    ],
+    "year": 2026,
+    "abstract": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient data exchange across heterogeneous medical devices. A series of virtual simulations replicating real-world healthcare scenarios were conducted to eval",
+    "doi": "10.1109/ISMICT64722.2025.11059402",
+    "pdf_url": "https://arxiv.org/pdf/2612.24852v1",
+    "journal": "2025 19th International Symposium on Medical Information and Communication Technology (ISMICT)",
+    "url": "http://arxiv.org/abs/2612.24852v1",
+    "fetched_at": "2026-12-16T10:48:19.737951+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.24792v1",
+    "source": "arxiv",
+    "title": "Dynamic Asynchronous Controller for Integrated Photonic Networks: Introducing CLAP",
+    "authors": [
+      "Felipe Gohring de Magalhaes"
+    ],
+    "year": 2026,
+    "abstract": "With the increasing core counts in chip multiprocessors (CMPs), traditional electrical networks-on-chip (eNoCs) are facing limitations in energy efficiency, bandwidth, and scalability. Optical integrated networks (OINs) have emerged as a promising alternative, offering high bandwidth, low energy consumption, and native support for broadcast communication. However, the effectiveness of OINs is often constrained by the latency and complexity of their control planes, especially in large-scale systems. This paper introduces CLAP, a fully decentralized, asynchronous control mechanism designed to overcome these challenges. CLAP leverages a modular, clockless architecture based on click elements to enable low-latency, scalable routing without the need for global synchronization. Simulation and sy",
+    "doi": "10.1145/3768617.3770729",
+    "pdf_url": "https://arxiv.org/pdf/2612.24792v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.24792v1",
+    "fetched_at": "2026-12-16T10:48:19.738024+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.21947v1",
+    "source": "arxiv",
+    "title": "Toward a Central Trigger Processor for the CTAO LST Advanced Camera",
+    "authors": [
+      "María Molina-Delicado",
+      "Alejandro Pérez-Aguilera",
+      "Jorge Buces Sáez",
+      "Luis Ángel Tejedor Álvarez",
+      "Juan Abel Barrio Uña",
+      "Daniel Nieto Castaño"
+    ],
+    "year": 2026,
+    "abstract": "The Advanced Silicon Photomultiplier-based Camera for the Cherenkov Telescope Array Observatory Large-Sized Telescopes adopts a fully digital readout architecture that imposes stringent bandwidth and latency requirements on the Central Trigger Processor board, which must implement real-time camera-level and stereoscopic trigger decisions. This paper presents the design of a prototype covering one third of the camera, conceived as an intermediate validation step towards the full system, together with experimental results from two dedicated testbenches. High-speed optical link performance has been characterized at 10 Gbps under raw, Aurora 64b/66b, and JESD204C protocols, demonstrating bit error rates below $10^{-13}$ over fiber lengths up to 92 m, which bounds the target distances of the fi",
+    "doi": "10.1109/TNS.2026.3753192",
+    "pdf_url": "https://arxiv.org/pdf/2612.21947v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.21947v1",
+    "fetched_at": "2026-12-16T10:48:25.278075+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.24997v1",
+    "source": "arxiv",
+    "title": "The competition between Ohmic and drag based heating in laser-driven isochoric plasmas",
+    "authors": [
+      "R. A. B. Alraddadi",
+      "A. P. L. Robinson",
+      "Raoul M G M Trines",
+      "N. C. Woolsey"
+    ],
+    "year": 2026,
+    "abstract": "Energy deposition using laser-driven fast (relativistic) electrons is an efficient and effective method for creating hot high-density plasmas at constant volume. The energy deposition process involves a complex interplay between Ohmic and drag-heating that determines the target electron temperature and temperate gradients. Here we present a computational study, using the hybrid particle-in-cell code ZEPHYROS to investigate the competition between drag and Ohmic heating. A reduced analytical model is provided to elucidate the results and to identify the general dependencies of Ohmic and drag-heating with ion density, laser intensity and pulse length. The results indicate that the two heating mechanisms are weakly dependent on the fast electron density with the strongest gradients resulting ",
+    "doi": "10.1063/5.0333940",
+    "pdf_url": "https://arxiv.org/pdf/2612.24997v1",
+    "journal": "Phys. Plasmas 33, 122704 (2026)",
+    "url": "http://arxiv.org/abs/2612.24997v1",
+    "fetched_at": "2026-12-16T10:48:54.865559+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.24727v1",
+    "source": "arxiv",
+    "title": "LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation",
+    "authors": [
+      "Juan Luis Hortelano",
+      "Victor Jiménez-Bermejo",
+      "Jorge Villagra"
+    ],
+    "year": 2026,
+    "abstract": "Autonomous vehicles today rely on high-definition maps for navigation and scene understanding. The creation and maintenance of these maps are costly processes that raise the entry bar for the deployment of autonomous driving technologies in the real world. A potential solution to this problem is estimating the drivable area in real time, a capability made possible by recent advancements in sensor technology and particularly relevant for complex urban environments. LiDAR-only methods for detecting drivable area are scarce and typically appear in fusion frameworks with other sensor technologies. Nevertheless, the optimization of single-sensor modalities coupled with flexible fusion solutions are key to unlock the dependencies on high-definition maps that navigation systems have nowadays. In ",
+    "doi": "10.1109/OJITS.2026.3670457",
+    "pdf_url": "https://arxiv.org/pdf/2612.24727v1",
+    "journal": "J. L. Hortelano, V. Jiménez-Bermejo and J. Villagra, \"LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation,\" in IEEE Open Journal of Intelligent Transportation Systems, vol. 7, pp. 728-745, 2026",
+    "url": "http://arxiv.org/abs/2612.24727v1",
+    "fetched_at": "2026-12-16T10:49:01.138013+00:00",
+    "material": "other"
   }
 ]
