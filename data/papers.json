@@ -17229,5 +17229,62 @@
     "url": "http://arxiv.org/abs/2612.24727v1",
     "fetched_at": "2026-12-16T10:49:01.138013+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.25740v1",
+    "source": "arxiv",
+    "title": "Cosmic-ray test of a prototype detector array with SiPM-ASIC readout for the Advanced Multi-neutron Detector Array (AMDA)",
+    "authors": [
+      "Cheng Wang",
+      "Zaihong Yang",
+      "Zhongtao Shen",
+      "Hao Liu",
+      "Jinning Li",
+      "Chengjun Zhang"
+    ],
+    "year": 2026,
+    "abstract": "High-resolution and high-efficiency neutron detector arrays based on plastic scintillators are indispensable tools for investigating exotic nuclear structures and neutron correlations near the neutron drip line. A prototype detector array for the Advanced Multi-neutron Detector Array (AMDA) was constructed using BC408 plastic scintillators read out at both ends by multiple silicon photomultipliers (SiPMs) together with ASIC-based electronics. Position calibration and performance evaluation were conducted using cosmic rays. The results show that averaging the timing signals from multiple SiPMs coupled to the same end of each plastic scintillator bar significantly improves the timing and position resolutions of the detector unit. By averaging the signals from four SiPMs at one end, the best ",
+    "doi": "10.1016/j.nima.2026.172336",
+    "pdf_url": "https://arxiv.org/pdf/2612.25740v1",
+    "journal": "Nucl. Instrum. Methods Phys. Res. A 1096 (2027) 172336",
+    "url": "http://arxiv.org/abs/2612.25740v1",
+    "fetched_at": "2026-12-18T03:39:29.736231+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28386v1",
+    "source": "arxiv",
+    "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+    "authors": [
+      "Exaud Tarimo",
+      "Huanlai Xing",
+      "Lexi Xu",
+      "Zonghai Zhu",
+      "Li Feng"
+    ],
+    "year": 2026,
+    "abstract": "Multi-UAV systems have emerged as key platforms for cooperative sensing and real-time edge intelligence in wireless networks. However, achieving reliable edge inference over constrained bandwidth and noisy wireless channels remains a fundamental challenge. Existing methods either transmit redundant multi-view features or rely on task-specific optimization objectives, which can compromise semantic consistency, particularly under low signal-to-noise ratio (SNR) conditions. To address these limitations, we propose an energy-calibrated semantic communication framework for multi-UAV systems, termed ECSC-MUAV, which enforces semantic alignment in the learned feature space. Specifically, a feature extractor maps observations into a shared representation space, followed by a lightweight encoder ge",
+    "doi": "10.1109/LWC.2026.3762316",
+    "pdf_url": "https://arxiv.org/pdf/2612.28386v1",
+    "journal": "IEEE Wireless Communications Letters (2026)",
+    "url": "http://arxiv.org/abs/2612.28386v1",
+    "fetched_at": "2026-12-18T03:39:59.137661+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28303v1",
+    "source": "arxiv",
+    "title": "Graph Evidence Is Not Text Evidence: Serialization Faithfulness as Structural Invariance in Graph-Grounded Language Models",
+    "authors": [
+      "Lifan Hu"
+    ],
+    "year": 2026,
+    "abstract": "Graph-grounded language models are usually evaluated by answer accuracy, yet a serialized prompt is a string representation of a graph rather than the graph itself. We argue that faithful graph-grounded reasoning requires the composed predictor $F_θ\\circ z$ to be well-defined on graph-query equivalence classes: structurally equivalent graph-query pairs should induce the same prediction regardless of textual realization. We formalize this as a structural invariance property, decompose unfaithfulness into syntactic instability, semantic interference, and distractor susceptibility, and introduce corresponding diagnostics. On controlled graph reasoning tasks, DeepSeek-V4-Flash achieves 98.9% accuracy and near-perfect syntactic stability ($\\mathrm{FS} = .975$), yet its isomorphism consistency d",
+    "doi": "10.18653/2026.groundlm-1.23",
+    "pdf_url": "https://arxiv.org/pdf/2612.28303v1",
+    "journal": "Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026), pp. 305-309, 2026",
+    "url": "http://arxiv.org/abs/2612.28303v1",
+    "fetched_at": "2026-12-18T03:39:59.137834+00:00",
+    "material": "other"
   }
 ]
