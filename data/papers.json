@@ -17286,5 +17286,80 @@
     "url": "http://arxiv.org/abs/2612.28303v1",
     "fetched_at": "2026-12-18T03:39:59.137834+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.29216v1",
+    "source": "arxiv",
+    "title": "Ball rigidity and global stability from boundary chord means",
+    "authors": [
+      "Omri Abas"
+    ],
+    "year": 2026,
+    "abstract": "A ray starts at a boundary point of a convex body and travels in a direction sampled by the cosine law. For every $d\\ge 2$ we prove that a convex body in $\\mathbb{R}^d$ with $C^1$ boundary is a ball if the mean distance to the next hit is independent of the starting point. For $d=3$ this means that a homogeneous body of this kind is a ball if its own gravity has constant normal component on the surface. The proof pairs reflected rays at a point where a containing ball touches the body. For $d\\ge 3$ the result is stable: the boundary lies in a shell about the centroid whose thickness, relative to its outer radius, is at most a constant $C(d)$ times the oscillation of the mean divided by its boundary average. Ellipses rule out a linear estimate in the plane. We deduce, without assumptions on",
+    "doi": "10.5281/zenodo.25334108",
+    "pdf_url": "https://arxiv.org/pdf/2612.29216v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.29216v1",
+    "fetched_at": "2026-12-19T03:33:16.045879+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28982v1",
+    "source": "arxiv",
+    "title": "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
+    "authors": [
+      "Chaoyue Fei",
+      "Hafsa Nouhi",
+      "Gaoyuan Liu",
+      "Tom Lefebvre",
+      "Bram Vanderborght",
+      "Frederik Ostyn"
+    ],
+    "year": 2026,
+    "abstract": "Reflected mass is widely used to assess collision severity in physical human-robot interaction. Mean reflected mass (MRM) summarizes this quantity by averaging over the full three-dimensional translational space. In rank-deficient or constrained settings, however, unreachable or task-irrelevant directions can dominate this average, and unbounded reflected mass causes MRM to diverge. We propose generalized mean reflected mass (GMRM), a dimension-adaptive metric that averages reflected mass over the reachable or task-specified subspace; it recovers MRM in full-rank three-dimensional task spaces and admits closed-form expressions for one- and two-dimensional subspaces. At the all-zero configuration of a SCARA manipulator, where the translational Jacobian has rank 2, GMRM was finite at 1.04 kg",
+    "doi": "10.1109/LRA.2026.3763919",
+    "pdf_url": "https://arxiv.org/pdf/2612.28982v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.28982v1",
+    "fetched_at": "2026-12-19T03:33:16.046132+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28538v1",
+    "source": "arxiv",
+    "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+    "authors": [
+      "Esa Apriaskar",
+      "Xingyu Liu",
+      "Amornyos Horprasert",
+      "Lyudmila Mihaylova"
+    ],
+    "year": 2026,
+    "abstract": "Autonomous vehicle (AV) control with reinforcement learning (RL) policy generation has been an active area of research. However, most state-of-the-art methods assume that data is available and sufficient for training, whereas in a practical traffic system, some data may be missing due to sensor failures or communication losses. This paper presents a probabilistic prediction approach leveraging deep kernel learning (DKL) to handle uncertainties arising from missing data during RL policy learning. The prediction result is induced into the policy learning of a proximal policy optimisation (PPO). DKL uses data from the initial episodes of policy learning to train a probabilistic prior before using it for the rest of the policy learning. The proposed framework is evaluated through simulations o",
+    "doi": "10.1109/MFI71415.2026.11787729",
+    "pdf_url": "https://arxiv.org/pdf/2612.28538v1",
+    "journal": "2026 IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems (MFI), Pilsen, Czech Republic, 2026, pp. 1-6",
+    "url": "http://arxiv.org/abs/2612.28538v1",
+    "fetched_at": "2026-12-19T03:35:15.995410+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28453v1",
+    "source": "arxiv",
+    "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+    "authors": [
+      "Esa Apriaskar",
+      "Xingyu Liu",
+      "Amornyos Horprasert",
+      "Lyudmila Mihaylova"
+    ],
+    "year": 2026,
+    "abstract": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties are a persistent factor. While some environmental features can be directly measured by certain sensors, measuring accurately the velocity of moving vehicles presents a substantial challenge. To this end, this paper demonstrates the utilisation of a powerful non-parametric method, Gaussian process regression, in combination with a method that leverages deep neural networks, known as Deep Kernel Learning (DKL), to estimate the vehicle speed using other existing data in the simulation that are considered feasible in real-world scenarios.   The methodology is experimentally evaluated in a single ",
+    "doi": "10.1109/ICCMA63715.2024.10843894",
+    "pdf_url": "https://arxiv.org/pdf/2612.28453v1",
+    "journal": "2024 12th International Conference on Control, Mechatronics and Automation (ICCMA), London, UK, 2024, pp. 23-28",
+    "url": "http://arxiv.org/abs/2612.28453v1",
+    "fetched_at": "2026-12-19T03:35:15.995517+00:00",
+    "material": "other"
   }
 ]
