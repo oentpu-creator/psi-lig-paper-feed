@@ -17361,5 +17361,26 @@
     "url": "http://arxiv.org/abs/2612.28453v1",
     "fetched_at": "2026-12-19T03:35:15.995517+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.28567v1",
+    "source": "arxiv",
+    "title": "Coupled Tunneling and Optical Modeling of Multi-Junction Laser Diodes: The Role of Spatial Hole Burning and Tunneling Parameters",
+    "authors": [
+      "Eduard Kuhn",
+      "Daria Dolinina",
+      "Markus Kantner",
+      "Uwe Bandelow",
+      "Andreas Schenk",
+      "Hans Wenzel"
+    ],
+    "year": 2026,
+    "abstract": "Multi-junction tunnel diode lasers achieve high output power by electrically connecting multiple active regions through heavily doped tunnel junctions operated in reverse bias. Accurate simulation of these devices requires self-consistent treatment of carrier transport, optical fields, and longitudinal power distribution. However, commercial simulation tools often implement only a subset of the necessary physical models, limiting their quantitative accuracy. We present a simulation framework that combines a nonlocal band-to-band tunneling formulation based on Landauer's conduction formula with Wentzel-Kramers-Brillouin (WKB) transmission rates, self-consistent solution of the Helmholtz equation for optical mode calculations, and the treat-power-as-parameter approach for computing longitudi",
+    "doi": "10.1103/kmxd-pl3c",
+    "pdf_url": "https://arxiv.org/pdf/2612.28567v1",
+    "journal": "Phys. Rev. Applied 26, 064032 (2026)",
+    "url": "http://arxiv.org/abs/2612.28567v1",
+    "fetched_at": "2026-12-20T03:17:06.990573+00:00",
+    "material": "other"
   }
 ]
