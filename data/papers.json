@@ -17382,5 +17382,26 @@
     "url": "http://arxiv.org/abs/2612.28567v1",
     "fetched_at": "2026-12-20T03:17:06.990573+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "ss_da90b52f47e7336c",
+    "source": "semantic_scholar",
+    "title": "Eu3+-Doped Surface-Oxidized Porous Silicon Nanoparticles with Broadband UV-Sensitized Red Emission toward Luminescent Drug-Delivery Platforms",
+    "authors": [
+      "Mohamed Yousri Ben Zaied",
+      "A. Safonova",
+      "Guilherme Concas",
+      "N. Daldosso",
+      "G. Mariotto",
+      "M. Cassetta"
+    ],
+    "year": 2026,
+    "abstract": "\n This work investigates the interaction between europium ions (Eu3+) and surface-oxidized porous silicon nanoparticles. The resulting Eu3+-doped pSi/SiOx particles were characterized by dynamic light scattering (DLS), which revealed a bimodal hydrodynamic size distribution centered at approximately 70 and 450 nm, corresponding to nanoparticle and submicron particle populations, respectively. The chemical and optical properties of the materials were investigated by photoluminescence (PL), Raman, Fourier-transform infrared (FTIR), and X-ray photoelectron (XPS) spectroscopy. The optical results indicate that the pSi/SiOx matrix acts as an efficient sensitizing host, combining broadband UV absorption with energy transfer to Eu3+ and leading to characteristic narrow-band red emission. The resu",
+    "doi": "10.1021/acsanm.6c03824",
+    "pdf_url": "",
+    "journal": "ACS Applied Nano Materials",
+    "url": "https://www.semanticscholar.org/paper/da90b52f47e7336cc2a9d3999e40ae32987d03d9",
+    "fetched_at": "2026-12-22T05:11:34.047948+00:00",
+    "material": "PSi"
   }
 ]
