@@ -17403,5 +17403,97 @@
     "url": "https://www.semanticscholar.org/paper/da90b52f47e7336cc2a9d3999e40ae32987d03d9",
     "fetched_at": "2026-12-22T05:11:34.047948+00:00",
     "material": "PSi"
+  },
+  {
+    "paper_id": "arxiv_2612.37081v1",
+    "source": "arxiv",
+    "title": "Detection of a Hot X-ray Halo around the Arches Star Cluster",
+    "authors": [
+      "Roman Krivonos",
+      "Alexey Vikhlinin",
+      "Andrei Bykov",
+      "Danir Badmaev",
+      "Maria Kalyashova",
+      "Andrey Mukhin"
+    ],
+    "year": 2026,
+    "abstract": "It has become possible to study the non-thermal emission from the Arches star cluster at the Galactic center after a significant reduction in the reflected emission from the nearby molecular cloud. Recently, evidence has been obtained for the presence of a hard component in the cluster spectrum that can presumably result from the synchrotron emission or inverse Compton scattering of relativistic electrons or be produced by the hot-plasma emission from massive cluster stars. Using deep Chandra observations, we have studied the vicinity around the Arches to confirm the non-thermal emission. We have found that an extended emission is observed in the 4-8 keV energy band at distances of 10''-15'' from the cluster center, which cannot be explained by the emission of known central bright sources.",
+    "doi": "10.1134/S1063773726700581",
+    "pdf_url": "https://arxiv.org/pdf/2612.37081v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.37081v1",
+    "fetched_at": "2026-12-23T04:26:44.060468+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.36960v1",
+    "source": "arxiv",
+    "title": "How to operate a compensated LGAD",
+    "authors": [
+      "S. Galletto",
+      "N. Cartiglia",
+      "A. R. Altamura",
+      "R. Arcidiacono",
+      "A. Bisht",
+      "M. Centis Vignali"
+    ],
+    "year": 2026,
+    "abstract": "This contribution presents a parametric analysis and TCAD simulations of the radiation resistance of compensated LGADs. In such designs, the gain layer is engineered through compensation of acceptor and donor dopants. Following radiation-induced deactivation of donor and acceptor atoms in the gain layer, the goal is to preserve the multiplication mechanism beyond the radiation tolerance of current LGAD technology of $2\\times10^{15}$ n$_{\\text{eq}}$/cm$^2$ for 50 $μ$m-thick sensors. The conditions under which compensated LGADs may achieve improved radiation hardness with respect to conventional LGAD technology are presented. Starting from assumptions regarding acceptor and donor deactivation rates, the optimal initial concentrations that maximize the extent of LGAD radiation tolerance is co",
+    "doi": "10.1088/1748-0221/21/08/C08012",
+    "pdf_url": "https://arxiv.org/pdf/2612.36960v1",
+    "journal": "JINST 21 (2026) C08012",
+    "url": "http://arxiv.org/abs/2612.36960v1",
+    "fetched_at": "2026-12-23T04:26:44.060660+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.36943v1",
+    "source": "arxiv",
+    "title": "A Discrete-Event Simulator for TSCH Networks",
+    "authors": [
+      "Stefano Scanzio",
+      "Gianluca Cena"
+    ],
+    "year": 2026,
+    "abstract": "This work presents a realistic example of the use of TSCHmodeler, a discrete-event simulator for wireless sensor networks based on time slotted channel hopping. The simulator is written in Python, which makes it easy to use and adapt to different application contexts, including testing new techniques, evaluating scenarios before deploying real devices, or interfacing with the physical environment in a network-digital-twin fashion. In the simple example we present, different network configurations are compared. Results are discussed with particular attention to how the simulator can be used to improve typical network performance indices such as latency and energy consumption.",
+    "doi": "10.1109/WFCS67029.2026.11511561",
+    "pdf_url": "https://arxiv.org/pdf/2612.36943v1",
+    "journal": "22nd IEEE International Conference on Factory Communication Systems (WFCS 2026)",
+    "url": "http://arxiv.org/abs/2612.36943v1",
+    "fetched_at": "2026-12-23T04:26:44.060681+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.35952v1",
+    "source": "arxiv",
+    "title": "Geometric Deep Learning for Molecular Modelling and Design",
+    "authors": [
+      "Chaitanya K. Joshi"
+    ],
+    "year": 2026,
+    "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework ",
+    "doi": "10.17863/CAM.128675",
+    "pdf_url": "https://arxiv.org/pdf/2612.35952v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.35952v1",
+    "fetched_at": "2026-12-23T04:28:22.706521+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.35364v1",
+    "source": "arxiv",
+    "title": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
+    "authors": [
+      "Omar Khan",
+      "Rani Malhotra"
+    ],
+    "year": 2026,
+    "abstract": "Last-mile delivery robots (LMDRs) promise cheap, green, contactless delivery, but they do it on sidewalks: shared pedestrian infrastructure that people of all abilities depend on. Current robot designs largely assume a pedestrian who can see, hear, and step aside. We conducted four online focus groups with 14 participants of diverse abilities and disabilities to examine LMDR design through the lens of universal design (UD). The sample is small and weighted toward blind and low-vision participants, with no d/Deaf participants, so we treat the study as exploratory. Each session paired a described robot encounter with a facilitator-narrated web simulation in which the robot asks to pass, waits when told to, and passes when told it may. Using reflexive thematic analysis with the seven UD princ",
+    "doi": "10.1145/3833868.3874519",
+    "pdf_url": "https://arxiv.org/pdf/2612.35364v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.35364v1",
+    "fetched_at": "2026-12-23T04:28:22.706630+00:00",
+    "material": "other"
   }
 ]
