@@ -17589,5 +17589,21 @@
     "url": "http://arxiv.org/abs/2612.39644v1",
     "fetched_at": "2026-12-25T04:17:58.598473+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.41431v1",
+    "source": "arxiv",
+    "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+    "authors": [
+      "Şölen Balman"
+    ],
+    "year": 2026,
+    "abstract": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.3$\\pm$0.3 mHz which is comparatively stronger. I show that the significance of these detections are above 3$σ$. The broadband noise can be modeled with Lorentzians as in other X-ray binaries with a broad component in the X-rays and the optical B-band besides the detected narrow QPO components. I sug",
+    "doi": "10.3847/1538-4357/aed1f4",
+    "pdf_url": "https://arxiv.org/pdf/2612.41431v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.41431v1",
+    "fetched_at": "2026-12-27T03:53:06.034955+00:00",
+    "material": "other"
   }
 ]
