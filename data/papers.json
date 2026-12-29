@@ -17605,5 +17605,95 @@
     "url": "http://arxiv.org/abs/2612.41431v1",
     "fetched_at": "2026-12-27T03:53:06.034955+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.43393v1",
+    "source": "arxiv",
+    "title": "QGen: Dynamic AI Question Generation During Live Classroom Lectures",
+    "authors": [
+      "Brennan Jones",
+      "Erick Purwanto",
+      "Teng Ma"
+    ],
+    "year": 2026,
+    "abstract": "University students occasionally struggle to ask questions in class. While AI can support learning, little is known about how it can support in-class question asking. We developed an AI system that generates questions in real time from lecture content and a mobile interface that allows students to view, vote on, and submit their own questions alongside AI-generated ones. We deployed this system in four computer-science lectures, and found that AI-generated questions helped students consider lecture content from different perspectives. For some, this prompted deeper reflection on what to ask. However, others reported reduced motivation to form their own questions, suggesting risks of overreliance. Although students found the AI helpful, they more frequently voted for questions asked by thei",
+    "doi": "10.1145/3841580.3841591",
+    "pdf_url": "https://arxiv.org/pdf/2612.43393v1",
+    "journal": "Proceedings of the 14th International Conference on Human-Agent Interaction (HAI'26), ACM, New York, NY, USA, 2026, pp. 73-82",
+    "url": "http://arxiv.org/abs/2612.43393v1",
+    "fetched_at": "2026-12-29T05:37:53.872276+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.42979v1",
+    "source": "arxiv",
+    "title": "Restoring price signals in electricity markets: A rule-based alternative to cost-plus regulation",
+    "authors": [
+      "Erkan Erdogdu"
+    ],
+    "year": 2026,
+    "abstract": "Electricity tariff setting in emerging economies often faces a governance trilemma between cost recovery, macroeconomic stability, and political acceptability. This paper develops and evaluates a transparent, rule-based tariff mechanism as an alternative to discretionary, audit-centered regulation. Using Turkiye as a case study for high-inflation and high-loss environments, we apply an Autoregressive Distributed Lag (ARDL) framework to examine whether residential electricity bills can be benchmarked against publicly observable cost drivers, specifically consumer price index (CPI) and wholesale market clearing prices (MCP). The empirical results indicate that the exchange rate does not enter the long-run tariff equation independently once wholesale market prices are included. Correlation an",
+    "doi": "10.1016/j.eneco.2026.109551",
+    "pdf_url": "https://arxiv.org/pdf/2612.42979v1",
+    "journal": "Energy Economics, 161, 109551, 2026",
+    "url": "http://arxiv.org/abs/2612.42979v1",
+    "fetched_at": "2026-12-29T05:37:53.872701+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.43464v1",
+    "source": "arxiv",
+    "title": "Delivery Guarantees as a System Property: A Crash-Conformance Study of Transactional Outbox and Inbox Libraries for Microservices",
+    "authors": [
+      "Serhat Har",
+      "Amar Amouri",
+      "İsmail Bütün"
+    ],
+    "year": 2026,
+    "abstract": "Microservices that change a database and notify other services through a message broker often rely on transactional outbox and inbox libraries. These libraries document at-least-once or exactly-once delivery, but the guarantee must hold across the application, library, database and broker. This paper presents an experimental conformance study of thirteen such libraries on five platforms; twelve received verdicts. A harness kills processes at random times and at selected wire-protocol steps and kills brokers, databases and relays. An oracle outside the libraries compares committed orders with consumer effects. It detected the seeded violation in all 155 valid control runs, and all observed effects belonged to committed orders. Losses occurred where a library assumed that the broker held a m",
+    "doi": "10.3390/fi0004756124",
+    "pdf_url": "https://arxiv.org/pdf/2612.43464v1",
+    "journal": "Future Internet 2027, 19(1), 13",
+    "url": "http://arxiv.org/abs/2612.43464v1",
+    "fetched_at": "2026-12-29T05:38:14.099710+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.42211v1",
+    "source": "arxiv",
+    "title": "Death Is Not the End: A Longitudinal Study on the Impact of Automatic Updates on Container Vulnerability Lifespans",
+    "authors": [
+      "Simge Tekin",
+      "Octavian Suciu",
+      "Sungsu Kwag",
+      "Yonghwi Kwon",
+      "Tudor Dumitras"
+    ],
+    "year": 2026,
+    "abstract": "The emergence of immutable infrastructures such as container ecosystems has transformed how software is built, deployed, and maintained. In particular, patches that were traditionally delivered through in-place updates are now applied through image rebuilds and propagated through hierarchies of dependent images. Despite these substantial structural changes in patch delivery, the security impacts, such as the lifecycle of vulnerabilities and patching responsibilities in the software supply chain, remain understudied.   Examining maintainer and user interactions across official Docker repositories, we find that maintainers often rely on automated patching of inherited vulnerabilities rather than intervening manually, while unclear maintenance timelines and responsibility boundaries impede re",
+    "doi": "10.1109/SP63933.2026.00227",
+    "pdf_url": "https://arxiv.org/pdf/2612.42211v1",
+    "journal": "2026 IEEE Symposium on Security and Privacy (SP), San Francisco, CA, USA, 2026, pp. 4147-4164",
+    "url": "http://arxiv.org/abs/2612.42211v1",
+    "fetched_at": "2026-12-29T05:38:14.100164+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.43018v1",
+    "source": "arxiv",
+    "title": "SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting",
+    "authors": [
+      "Ido Faran",
+      "Nathan S. Netanyahu",
+      "Maxim Shoshany"
+    ],
+    "year": 2026,
+    "abstract": "Forecasting vegetation dynamics over decades requires learning from both seasonal cycles and long-term trends. Accurate forecasting over such timescales is challenging because ecosystems carry legacy effects of past disturbances, climatic variability, and recovery that shape future vegetation responses. However, existing deep learning methods for satellite image time series operate on short temporal windows of weeks to months. They do not capture the multidecadal patterns that encode this ecological memory. We present Seasonal Vision Transformer (SeasonalViT), a transformer-based model that processes 140 seasonal Landsat NDVI observations per location, collected over 35 years. The model separates vegetation dynamics into two temporal scales: within-year phenological transitions and across-",
+    "doi": "10.1109/JSTARS.2026.3710845",
+    "pdf_url": "https://arxiv.org/pdf/2612.43018v1",
+    "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 19, pp. 25566-25588, 2026",
+    "url": "http://arxiv.org/abs/2612.43018v1",
+    "fetched_at": "2026-12-29T05:39:19.638435+00:00",
+    "material": "other"
   }
 ]
