@@ -17695,5 +17695,64 @@
     "url": "http://arxiv.org/abs/2612.43018v1",
     "fetched_at": "2026-12-29T05:39:19.638435+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.46820v1",
+    "source": "arxiv",
+    "title": "Spin-Reorientation-Induced Topological Hall and Nernst Effects in a Kagome Magnet Tb(Mn$_{1-x}$Cr$_x$)$_6$Sn$_6$ $x \\approx 0.4$",
+    "authors": [
+      "Olajumoke Oluwatobiloba Emmanuel",
+      "Shuvankar Gupta",
+      "Si Athena Chen",
+      "Tao Hong",
+      "Narendirakumar Narayanan",
+      "Thomas Heitmann"
+    ],
+    "year": 2026,
+    "abstract": "Materials with kagome-lattice, which host Dirac bands, flat bands, and van Hove singularities, often exhibit unconventional transport phenomena when coupled to magnetic order. TbMn$_6$Sn$_6$ with a kagome plane of Mn atoms is an excellent platform showcasing such property-geometry relationship. In this article, via magnetization, electronic, and thermoelectric transport, as well as single-crystal neutron diffraction measurements, we show that Cr substitution on the Mn sites drastically alters magnetic and electronic properties in Tb(Mn$_{1-x}$Cr$_x$)$_6$Sn$_6$ with $x \\approx 0.4$. Importantly, in contrast to the pristine compound, we find that this material exhibits an intermediate phase between two ferrimagnetic states with distinct in-plane and out-of-plane spin orientations. Near this ",
+    "doi": "10.1103/6cbz-w37v",
+    "pdf_url": "https://arxiv.org/pdf/2612.46820v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.46820v1",
+    "fetched_at": "2026-12-30T04:38:39.759594+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.46195v1",
+    "source": "arxiv",
+    "title": "Event-based Optical Flow Using Spatio-temporal Registration",
+    "authors": [
+      "Zhichao Li",
+      "Arren Glover",
+      "Lorenzo Natale",
+      "Chiara Bartolozzi"
+    ],
+    "year": 2026,
+    "abstract": "Optical flow forms a fundamental information for various motion related vision problems: e.g. SLAM, visual odometry, and object motion estimation. Event cameras are ideal vision sensors for on-line, dynamic tasks that require optical flow estimation, as they have high temporal resolution, high dynamic range and low latency. However, efficiently decoding optical flow from events for high frequency operation while maintaining accuracy is still an open problem. Batch-based optical flow algorithms (CNN or contrast maximisation) accumulate event data over a short period of time and achieve state-of-the-art performance in terms of accuracy, but at the cost of algorithm latency and lower update rates (on par with traditional cameras). In contrast, event-by-event algorithms only compute flow vecto",
+    "doi": "10.1109/TPAMI.2026.3729469",
+    "pdf_url": "https://arxiv.org/pdf/2612.46195v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.46195v1",
+    "fetched_at": "2026-12-30T04:40:05.719425+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.46194v1",
+    "source": "arxiv",
+    "title": "Exceptionally anisotropic thermal expansion in flat-band zero-dimensional hybrid perovskites",
+    "authors": [
+      "Huaxin Wu",
+      "Wenjie Liu",
+      "Qin Ling",
+      "Jiyang Fan"
+    ],
+    "year": 2026,
+    "abstract": "Achieving highly anisotropic thermal strain in solids remains a fundamental challenge, as conventional semiconductors typically exhibit thermal expansion anisotropy ratios, Δalpha over alpha_ave (defined as the relative difference between linear expansion coefficients alpha along two crystallographic directions), below 1. Here, we report an unprecedented degree of thermal expansion anisotropy in hierarchical zero-dimensional hybrid perovskites, where colossal positive thermal expansion (alpha up to +149*10^(-6)/K) and strong negative thermal expansion (apha down to -94*10^(-6)/K) coexist along different crystallographic axes, resulting in an anisotropy ratio reaching 5.6. This extreme anisotropy originates from orientation-dependent highly anharmonic phonon dynamics driven by hydrogen-bond",
+    "doi": "10.1063/5.0323338",
+    "pdf_url": "https://arxiv.org/pdf/2612.46194v1",
+    "journal": "Appl. Phys. Rev. 13, 021420 (2026)",
+    "url": "http://arxiv.org/abs/2612.46194v1",
+    "fetched_at": "2026-12-30T04:40:05.719464+00:00",
+    "material": "other"
   }
 ]
