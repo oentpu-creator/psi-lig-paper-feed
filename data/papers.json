@@ -17754,5 +17754,109 @@
     "url": "http://arxiv.org/abs/2612.46194v1",
     "fetched_at": "2026-12-30T04:40:05.719464+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.48668v1",
+    "source": "arxiv",
+    "title": "Tunable dissipative solitons in a parametric oscillator based on atomic four-wave mixing",
+    "authors": [
+      "Sutapa Ghosh",
+      "Brielle E. Anderson",
+      "Gregory Moille",
+      "Zhifan Zhou",
+      "Kevin Jones",
+      "Paul D. Lett"
+    ],
+    "year": 2026,
+    "abstract": "Temporal dissipative solitons are central to nonlinear photonics, yet conventional platforms such as optical fibers and microresonators provide limited dispersion tunability and weak nonlinearities. Here, we demonstrate a highly tunable soliton platform based on atom-light interactions in a rubidium-vapor optical parametric oscillator. A continuous-wave pump drives four-wave mixing in the vapor, generating probe and conjugate fields, one of which is fed back through a fiber loop to form the oscillator. By tuning the pump intensity and detuning, we control the dispersive properties and third-order nonlinearity of the medium, enabling the formation of diverse nonlinear states including bright and dark solitons, soliton crystals, dark-bright soliton pairs, platicons, and breather solitons. Un",
+    "doi": "10.1063/5.0343035",
+    "pdf_url": "https://arxiv.org/pdf/2612.48668v1",
+    "journal": "APL Photonics 11, 106111 (2026)",
+    "url": "http://arxiv.org/abs/2612.48668v1",
+    "fetched_at": "2026-12-31T04:43:04.221918+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.48705v1",
+    "source": "arxiv",
+    "title": "Ground-Level Signatures of Gamma- and Proton-Induced Extensive Air Showers in the PeV Range",
+    "authors": [
+      "Luis Recabarren Vergara",
+      "Michele Doro",
+      "Cornelia Arcaro",
+      "Tommaso Dorigo",
+      "Tommaso Guercio",
+      "Riccardo Lui"
+    ],
+    "year": 2026,
+    "abstract": "The features that extensive air showers (EAS) imprint on the ground encode the nature of the primary particle and underpin its reconstruction by wide-field, ground-based particle detector arrays. We present a systematic characterization of these ground-level signatures for gamma- and proton-induced showers in the PeV range, through Monte Carlo simulations performed with CORSIKA v7.4100, for fixed primary energies from 70 TeV to 7 PeV and zenith angles of 15° and 35° at a high-altitude (4770 m a.s.l.) SWGO-like site. We study the energy and lateral distributions of muons, electrons and photons at the ground, the footprint morphology and its evolution with zenith angle, and the muon lateral containment. While the electromagnetic component is comparable for the two primaries, proton showers c",
+    "doi": "10.3390/universe12120404",
+    "pdf_url": "https://arxiv.org/pdf/2612.48705v1",
+    "journal": "Universe 2026, 12, 404",
+    "url": "http://arxiv.org/abs/2612.48705v1",
+    "fetched_at": "2026-12-31T04:44:21.982479+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.48337v1",
+    "source": "arxiv",
+    "title": "Asymmetric and Scalable Electronic Hysteresis Induced by Ratchetlike Charge Injections in Van der Waals Heterostructures",
+    "authors": [
+      "Linshang Chen",
+      "Rui Mei",
+      "Heng Wu",
+      "Zhengyu Su",
+      "Kenji Watanabe",
+      "Takashi Taniguchi"
+    ],
+    "year": 2026,
+    "abstract": "Anomalous ferroelectric-like electronic hysteresis has recently been reported in intrinsically nonpolar graphene/hexagonal boron nitride (hBN) heterostructures and widely exploited to realize electrically switchable superconductivity, correlated insulators, and neuromorphic functionalities. The origin of this anomalous hysteresis is still under debate, hindering its applications. Among the proposals are moiré-driven charge transfer, twist angles between hBN, conductive sliding ferroelectricity and dielectric defects. Here we study the detailed hysteretic transport properties in dual-gated hBN/graphene/hBN heterostructures. Two devices that share the same moiré and twist angle configurations exhibit strikingly distinct hysteretic responses, allowing us to unambiguously rule out moiré-induce",
+    "doi": "10.1103/vg1s-h4x6",
+    "pdf_url": "https://arxiv.org/pdf/2612.48337v1",
+    "journal": "PRL (2026)",
+    "url": "http://arxiv.org/abs/2612.48337v1",
+    "fetched_at": "2026-12-31T04:44:27.971358+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.48263v1",
+    "source": "arxiv",
+    "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
+    "authors": [
+      "Yaiza Montero-Lamas",
+      "Alberto Fernandez",
+      "Marcos Gestal",
+      "Margarita Novales",
+      "Alfonso Orro"
+    ],
+    "year": 2026,
+    "abstract": "This study examines the prediction of bus travel times within urban corridors, using an extensive dataset from transit management databases and on-street sensors. The analysis focuses on a range of variables, including corridor configuration, general traffic conditions, and intrinsic bus transit factors. Employing Multiple Linear Regression (MLR), Artificial Neural Networks (ANN), Support Vector Regression (SVR), and Random Forest (RF), bus travel times are modelled across four distinct urban corridors in A Coruña, Spain, considering dynamic variables like traffic flow rate, general travel time, and average stream patronage per bus stop, with patronage showing the strongest influence on bus travel time in three of the four corridors, similar to the sum of all general traffic variables. Fur",
+    "doi": "10.1186/s12544-026-00815-3",
+    "pdf_url": "https://arxiv.org/pdf/2612.48263v1",
+    "journal": "Montero-Lamas, Y. et al. (2026). Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies. Eur. Transp. Res. Rev., 18, 57",
+    "url": "http://arxiv.org/abs/2612.48263v1",
+    "fetched_at": "2026-12-31T04:44:27.971390+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.47652v1",
+    "source": "arxiv",
+    "title": "Endogenous Agile AFDM for Security in 6G and Beyond: Principles, Applications and Key Technologies",
+    "authors": [
+      "Caiqin Li",
+      "Haibo Chen",
+      "Xingyao Zhang",
+      "Haoran Yin",
+      "Yanqun Tang",
+      "Chunjiang Ma"
+    ],
+    "year": 2026,
+    "abstract": "Future 6G space-air-ground-sea integrated network (SAGSIN) is expected to support increasingly diverse integrated sensing and communication (ISAC) requirements in highly dynamic and heterogeneous environments. Meanwhile, emerging hybrid threats such as interception, eavesdropping, jamming, and spoofing (IEJS) pose unprecedented security challenges to these complex systems. Conventional waveforms struggle to balance stringent performance and security demands, often requiring complicated multi-strategy integration. To tackle these issues, this paper proposes an agile mechanism based on affine frequency division multiplexing (AFDM). Benefiting from its flexible chirp-based subcarrier structure, AFDM enables reliable communication and high-precision sensing, while inherently supporting endogen",
+    "doi": "10.1109/MWC.2026.3768139",
+    "pdf_url": "https://arxiv.org/pdf/2612.47652v1",
+    "journal": "arXiv",
+    "url": "http://arxiv.org/abs/2612.47652v1",
+    "fetched_at": "2026-12-31T04:44:27.971665+00:00",
+    "material": "other"
   }
 ]
