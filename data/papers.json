@@ -17858,5 +17858,81 @@
     "url": "http://arxiv.org/abs/2612.47652v1",
     "fetched_at": "2026-12-31T04:44:27.971665+00:00",
     "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.50675v1",
+    "source": "arxiv",
+    "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
+    "authors": [
+      "Ian Wong",
+      "Matthew Belyakov",
+      "Joshua P. Emery",
+      "Michael E. Brown",
+      "Keith S. Noll"
+    ],
+    "year": 2026,
+    "abstract": "While substantial progress has been made in understanding the surface composition of Jupiter Trojans, their bulk properties remain poorly understood. Collisional families offer a powerful window into the internal chemical composition of primitive asteroids, as well as the thermophysical processes that have shaped their interiors since the time of formation. Recent JWST observations of the collisional fragment Eurybates uncovered a unique CO$_2$ feature not seen on other Trojans, suggesting that the CO$_2$ may stem from impact excavation of carbon-bearing material from the interior. This Letter presents JWST/NIRSpec observations of Ennomos, the largest member of its namesake collisional family. The 1.7-4.9 $μ$m spectra of Ennomos display strong CO$_2$ absorption bands analogous to the featu",
+    "doi": "10.3847/2041-8213/aed0b5",
+    "pdf_url": "https://arxiv.org/pdf/2612.50675v1",
+    "journal": "Wong et al. 2027, ApJL, 1014, L38",
+    "url": "http://arxiv.org/abs/2612.50675v1",
+    "fetched_at": "2027-01-01T04:58:26.741650+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.50566v1",
+    "source": "arxiv",
+    "title": "Low-Power GELU-Induced Dynamic Precision for Feed-Forward Networks in Transformers",
+    "authors": [
+      "Kai-Chieh Hsu",
+      "Tian-Sheuan Chang"
+    ],
+    "year": 2026,
+    "abstract": "Feed-forward networks (FFNs) consume a massive portion of the computation and memory budget in modern Transformers, yet dynamic mixed-precision techniques tailored to alleviate their overhead remain largely underexplored. Interestingly, the smooth activation functions (e.g., GELU) commonly utilized in FFNs feature low-derivative negative regions that can inherently tolerate larger quantization errors. Exploiting this error attenuation, our dynamic mixed-precision scheme initially evaluates the first FFN linear layer (FFN1) in low precision (INT4), dynamically bypassing high-precision (INT8) computations for partial sums within this error attenuation zone. Furthermore, we extend this mixed-precision approach to the second linear layer (FFN2) by applying low-precision computation to small-ma",
+    "doi": "10.1109/AICAS69579.2026.11761775",
+    "pdf_url": "https://arxiv.org/pdf/2612.50566v1",
+    "journal": "2026 IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS), Ha Long, Vietnam, 2026, pp. 285-289",
+    "url": "http://arxiv.org/abs/2612.50566v1",
+    "fetched_at": "2027-01-01T04:58:26.741798+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "ss_7368d2f1407e472f",
+    "source": "semantic_scholar",
+    "title": "From Phenolated Lignin to Few-Layered Graphene: Laser-Induced Carbonization for Micro-Supercapacitor Application",
+    "authors": [
+      "Anna A. Iurchenkova",
+      "Serena Frasca",
+      "Michelle Åhlén",
+      "Yuan-yin Zhu",
+      "M. Stro̷mme",
+      "Jonas Lindh"
+    ],
+    "year": 2025,
+    "abstract": ": This study explores the potential of phenolated lignin as a precursor for synthesizing graphene-like carbon materials through laser-induced carbonization (LIC). Key parameters � including formulation, laser speed, laser power, and lignin loading � were optimized to enhance the quality of the resulting LIC materials. Under optimized conditions, this method produced a high-quality, few-layer graphene-like carbon material. Comprehensive materials characterization (XPS, XRD, TGA, Raman spectroscopy, sheet resistivity, and elemental analysis) revealed that the material’s conductivity is driven by the formation of an sp 2 -hybridized conjugated carbon system and the reduction of both sp 3 -hybridized carbon and oxygen groups. The introduction of phenolic groups into the lignin structure enhanc",
+    "doi": "10.1021/acssuschemeng.5c05213",
+    "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acssuschemeng.5c05213?ref=article_openPDF",
+    "journal": "ACS Sustainable Chemistry &amp; Engineering",
+    "url": "https://www.semanticscholar.org/paper/7368d2f1407e472f794e345a9981859004cf12bc",
+    "fetched_at": "2027-01-01T04:58:39.490946+00:00",
+    "material": "other"
+  },
+  {
+    "paper_id": "arxiv_2612.50060v1",
+    "source": "arxiv",
+    "title": "Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds",
+    "authors": [
+      "Anuja Saini",
+      "Rishabh Jain",
+      "Vishal Jain"
+    ],
+    "year": 2026,
+    "abstract": "Aerial LiDAR has become the standard sensor for surveying overhead utility networks, yet converting a survey into a structured per-conductor digital asset record remains largely manual and time consuming. We present an end-to-end framework that converts aerial LiDAR surveys - raw or pre-classified - into structured, per-pole and per-conductor digital utility asset records. Network topology is reconstructed in a single forward pass by a dual-head ResUNet-FPN over four rasterised DSM channels - two class-dependent and two class-agnostic - regularised by ClassificationChannelDropout, a semantically structured masking scheme that forces the encoder to commit to the classification-invariant pathway and lifts pole detection by +7.1% (vs. the same model without the mask) on degraded inputs at no ",
+    "doi": "10.5244/C.40.319",
+    "pdf_url": "https://arxiv.org/pdf/2612.50060v1",
+    "journal": "Proceedings of the 37th British Machine Vision Conference (BMVC), 2026, Paper 1331",
+    "url": "http://arxiv.org/abs/2612.50060v1",
+    "fetched_at": "2027-01-01T04:58:50.947460+00:00",
+    "material": "other"
   }
 ]
